@@ -1,0 +1,15 @@
+{
+  "foto": "/home/claude/fotos/cafe.jpg",
+  "foto_drive": "1dXS5IfL_-pC23LHNNKCaryzzFj2RMOgP (78-lisboa-cafe-casaco-escuro.jpg, 1512x2016)",
+  "saida": "/tmp/kenia-teste",
+  "cortes": {"largo": [200, 40, 960], "medio": [300, 70, 820], "perto": [370, 100, 700]},
+  "slides": [
+    {"corte": "largo", "y": 640, "blocos": [{"caixa": "Se ninguém chama o seu negócio no direct, faça isso...", "tam": 56, "largura": 820}]},
+    {"corte": "medio", "y": 520, "blocos": [{"caixa": "Posta uma foto sua trabalhando e escreve:", "tam": 48, "largura": 640}, {"caixa": "“Qual é hoje o maior *travamento* do seu negócio?”", "tam": 48, "largura": 760}, {"caixa": "Depois coloca uma enquete:", "tam": 48}, {"enquete": ["Não tenho clientes", "Não sei vender"]}]},
+    {"corte": "medio", "y": 470, "blocos": [{"caixa": "Mas não termina aí.", "tam": 48}, {"caixa": "No story seguinte, escreve:", "tam": 48}, {"caixa": "“Se você pudesse me fazer UMA pergunta sobre o seu negócio, qual seria?”", "tam": 48, "largura": 640}, {"caixa": "E abre uma caixinha.", "tam": 48}]},
+    {"corte": "perto", "y": 560, "blocos": [{"caixa": "Quem votou ou respondeu acabou de levantar a mão.", "largura": 760}, {"caixa": "Essa pessoa está te dizendo: *eu tenho esse problema.*", "largura": 760}]},
+    {"corte": "medio", "y": 560, "blocos": [{"caixa": "Agora vem a parte que quase ninguém faz:", "largura": 720}, {"caixa": "Chama cada uma no direct com uma *solução de verdade*, não com tabela de preço."}]},
+    {"corte": "largo", "y": 600, "blocos": [{"caixa": "Antes de eu te explicar por que essa sequência funciona...", "largura": 780}, {"caixa": "dá 2 toques na tela ❤️"}]},
+    {"corte": "perto", "escurecer": 0.42, "y": 470, "blocos": [{"branco": "Funciona porque você para de empurrar oferta e começa a *ouvir.* Quem se sente ouvido, compra."}, {"caixa": "Comente *CLIENTES* que eu te mando no direct o passo a passo completo 🔥"}]}
+  ]
+}
