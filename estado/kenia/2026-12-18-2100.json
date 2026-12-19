@@ -1,0 +1,136 @@
+{
+ "foto": "/home/claude/carrosseis/assets/fotos-liuri/selfie-sem-camisa-serio.jpg",
+ "foto_drive": "fotos-liuri:selfie-sem-camisa-serio.jpg (olhar sério, close)",
+ "saida": "posts/2026-12-18/kenia-2100",
+ "cortes": {
+  "largo": [
+   0,
+   90,
+   1350
+  ],
+  "medio": [
+   70,
+   385,
+   1100
+  ],
+  "perto": [
+   60,
+   420,
+   1060
+  ]
+ },
+ "slides": [
+  {
+   "corte": "largo",
+   "y": 930,
+   "blocos": [
+    {
+     "caixa": "Eu pedia autorização até para *sair da cidade.* Eu era militar.",
+     "tam": 54
+    },
+    {
+     "caixa": "Você não tem chefe e pede licença *para cobrar.*",
+     "tam": 54
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 885,
+   "blocos": [
+    {
+     "caixa": "Férias? Autorização. Viagem? Autorização. Foram quatro anos assim.",
+     "tam": 48
+    },
+    {
+     "caixa": "Eu usava farda. *Qual é a sua desculpa?*",
+     "tam": 52
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 885,
+   "blocos": [
+    {
+     "caixa": "O cliente pergunta o preço e você se explica antes de dizer o número.",
+     "tam": 48
+    },
+    {
+     "caixa": "Isso é *pedir desculpa por trabalhar.*",
+     "tam": 52
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 885,
+   "blocos": [
+    {
+     "caixa": "\"São 50. Mas, se ficar pesado, faço por 40.\"",
+     "tam": 48
+    },
+    {
+     "caixa": "Ele não pediu desconto. *Você ofereceu por medo.*",
+     "tam": 52
+    }
+   ]
+  },
+  {
+   "corte": "largo",
+   "y": 930,
+   "blocos": [
+    {
+     "caixa": "Eu saí da farda. Fiz Uber, vim para Portugal, trabalhei em restaurante.",
+     "tam": 48
+    },
+    {
+     "caixa": "Ninguém me garantiu nada. *Eu fui.*",
+     "tam": 52
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 885,
+   "blocos": [
+    {
+     "caixa": "Em 2026 fui de 1.500 € para *7.000 € por mês* com massagem e sites.",
+     "tam": 48
+    },
+    {
+     "caixa": "Não esperei cliente nenhum *me autorizar.*",
+     "tam": 52
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 885,
+   "blocos": [
+    {
+     "caixa": "No próximo orçamento, diga o preço e *fique em silêncio.*",
+     "tam": 50
+    },
+    {
+     "caixa": "Dá 2 toques na tela se você já baixou o preço sem ninguém pedir ❤️",
+     "tam": 46
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "escurecer": 0.42,
+   "y": 800,
+   "blocos": [
+    {
+     "branco": "Você saiu do emprego para ser livre. *E virou soldado do próprio medo.*",
+     "tam": 58
+    },
+    {
+     "caixa": "Comente *CLIENTES* e eu te mostro como vender sem pedir licença 🔥"
+    }
+   ]
+  }
+ ]
+}

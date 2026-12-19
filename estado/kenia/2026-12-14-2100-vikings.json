@@ -1,0 +1,134 @@
+{
+ "foto": "/home/claude/fotos-kenia/IMG_9149.jpg",
+ "foto_drive": "15_2-H8xLneIMCLEOuYa_G8PWC-Ve8PzF (109APPLE/IMG_9149.JPG, 640x640, retrato de estúdio, camisa preta, braços cruzados, olhar sério)",
+ "saida": "posts/2026-12-14/kenia-2100-vikings",
+ "cortes": {
+  "largo": [
+   64,
+   0,
+   512
+  ],
+  "medio": [
+   100,
+   0,
+   440
+  ],
+  "perto": [
+   130,
+   20,
+   380
+  ]
+ },
+ "slides": [
+  {
+   "corte": "largo",
+   "y": 860,
+   "blocos": [
+    {
+     "caixa": "3 estratégias que os vikings usavam para *ganhar mais.*",
+     "tam": 60
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 840,
+   "blocos": [
+    {
+     "caixa": "Eles não eram só guerreiros."
+    },
+    {
+     "caixa": "Eram comerciantes. E sabiam cobrar *melhor do que você.*",
+     "tam": 52
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 830,
+   "blocos": [
+    {
+     "caixa": "1. Iam até onde estava o dinheiro.",
+     "tam": 52
+    },
+    {
+     "caixa": "Os barcos subiam rios rasos e chegavam a mercados *onde ninguém chegava.*"
+    },
+    {
+     "caixa": "Você fica esperando o cliente bater na porta."
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 800,
+   "blocos": [
+    {
+     "caixa": "2. Pesavam a prata na balança.",
+     "tam": 52
+    },
+    {
+     "caixa": "Nada de promessa. O pagamento era pelo peso, *na hora.*"
+    },
+    {
+     "caixa": "Você trabalha fiado e ainda dá desconto."
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 830,
+   "blocos": [
+    {
+     "caixa": "3. Cobravam para não atacar.",
+     "tam": 52
+    },
+    {
+     "caixa": "Reis ingleses pagavam tributo só para eles irem embora."
+    },
+    {
+     "caixa": "Quem não tem medo de perder o cliente *é quem define o preço.*"
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 800,
+   "blocos": [
+    {
+     "caixa": "Eu já precisei de 900 € por mês e recebia 700 €."
+    },
+    {
+     "caixa": "Em 2026 montei uma oferta com preço que eu defendo: de *1.500 € para 7.000 €* por mês."
+    }
+   ]
+  },
+  {
+   "corte": "largo",
+   "y": 820,
+   "blocos": [
+    {
+     "caixa": "Se você subir o preço amanhã, quantos clientes ficam?",
+     "tam": 52
+    },
+    {
+     "caixa": "Se a resposta te assusta, o problema não é o preço. *É a sua oferta.*"
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "escurecer": 0.42,
+   "y": 740,
+   "blocos": [
+    {
+     "branco": "Viking não dava desconto. *Você também não deveria.*",
+     "tam": 58
+    },
+    {
+     "caixa": "Comente *CLIENTES* e eu te mostro como cobrar o que você vale 🔥"
+    }
+   ]
+  }
+ ]
+}

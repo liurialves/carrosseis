@@ -1,0 +1,58 @@
+{
+ "saida": "posts/2026-12-19/classico-1500",
+ "hook": "Em quantos dias o seu negócio quebra? Se você não sabe, está mais perto do que pensa.",
+ "hook_hl": "está mais perto do que pensa.",
+ "slides": [
+  [
+   "Amanhã, ninguém te paga.",
+   "A sala, o anúncio e o mercado de casa continuam chegando. O cliente sumiu. As contas não.",
+   "Quantos dias você aguenta?"
+  ],
+  [
+   "A conta leva dois minutos.",
+   "Pegue o que você tem guardado e divida pelo que gasta por mês, somando negócio e casa. Exemplo ilustrativo: 1.200 € guardados e 2.400 € de gasto.",
+   "Deu meio mês. Quinze dias de vida."
+  ],
+  [
+   "Menos de 30 dias: você vive de sorte.",
+   "Uma gripe, uma máquina quebrada ou um cliente que some já te obriga a pedir dinheiro emprestado.",
+   "O seu negócio está a um susto de fechar."
+  ],
+  [
+   "De 30 a 90 dias: você respira, mas não escolhe.",
+   "Paga as contas e ainda aceita aquele cliente que você já devia ter recusado há meses.",
+   "Quem manda na sua agenda é o medo."
+  ],
+  [
+   "Mais de 90 dias: agora você é dono.",
+   "Dá para recusar desconto, testar um anúncio e ficar uma semana sem atender.",
+   "Reserva compra uma palavra: não."
+  ],
+  [
+   "Faça isso hoje: separe antes de gastar.",
+   "Abra uma conta só para a reserva. Cada vez que um cliente pagar, mande 10% para lá antes de qualquer outra despesa.",
+   "Se esperar sobrar no fim do mês, não sobra."
+  ],
+  [
+   "Eu já vivi com uma conta que não fechava.",
+   "Em Portugal, eu precisava de 800 a 900 € por mês e recebia 700 €. Um gerente amigo me emprestava dinheiro todo mês. Hoje eu tenho reserva.",
+   "Dê dois toques na tela se você já passou por isso."
+  ],
+  [
+   "Qual foi o seu número?",
+   "Comente só o número de dias. Sem explicar.",
+   "Envie para o amigo que nunca fez essa conta."
+  ]
+ ],
+ "images": {
+  "cover": "/home/claude/fotos-kenia/cap.jpg",
+  "2": "/home/claude/fotos-kenia/f17.jpg",
+  "3": "/home/claude/fotos-kenia/fho.jpg",
+  "4": "/home/claude/fotos-kenia/f40.jpg",
+  "5": "/home/claude/fotos-kenia/f9544.jpg",
+  "6": "/home/claude/fotos-kenia/fdu.jpg",
+  "7": "/home/claude/fotos-kenia/f9.jpg",
+  "8": "/home/claude/fotos-kenia/fja.jpg",
+  "9": "/home/claude/fotos-kenia/fmir.jpg"
+ }
+}

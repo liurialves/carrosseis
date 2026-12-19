@@ -1,0 +1,125 @@
+{
+ "foto": "/home/claude/fotos-kenia/casamento-noivos-3x.jpg",
+ "foto_drive": "1OI5YmWe-ZJMveFJMFq3ORI45dAEaqTvT (64-casamento-noivos-farda.jpg, 344x549, ampliada 3x)",
+ "saida": "posts/2026-12-12/kenia-2100",
+ "cortes": {
+  "largo": [
+   0,
+   0,
+   1032
+  ],
+  "medio": [
+   24,
+   30,
+   984
+  ],
+  "perto": [
+   60,
+   60,
+   900
+  ]
+ },
+ "slides": [
+  {
+   "corte": "largo",
+   "y": 860,
+   "blocos": [
+    {
+     "caixa": "Infelizmente, eu *não vou casar mais.*",
+     "tam": 62
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 850,
+   "blocos": [
+    {
+     "caixa": "Não vou casar de novo porque nunca vou me separar."
+    },
+    {
+     "caixa": "Eu já tenho a *mulher certa* do meu lado.",
+     "tam": 54
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 700,
+   "blocos": [
+    {
+     "caixa": "Conheci ela aos 17. Ela não queria namorar."
+    },
+    {
+     "caixa": "Eu disse: tudo o que eu quero, eu conquisto. Ela perguntou: tipo o quê? Eu respondi: *tipo você.*"
+    },
+    {
+     "caixa": "Três meses depois, estávamos namorando."
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 780,
+   "blocos": [
+    {
+     "caixa": "Perdi os dois empregos de uma vez. Ela não foi embora."
+    },
+    {
+     "caixa": "Vendemos chinelo, cosmético, joia e água na praia. Tínhamos dinheiro para um sorvete só. *E dividíamos.*"
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 780,
+   "blocos": [
+    {
+     "caixa": "Teve gente rindo: \"não casa, não vale a pena\"."
+    },
+    {
+     "caixa": "Pedi ela em casamento no dia da minha formatura na Aeronáutica. Casamos um ano depois. *Ela de branco, eu de farda.*"
+    }
+   ]
+  },
+  {
+   "corte": "largo",
+   "y": 760,
+   "blocos": [
+    {
+     "caixa": "Foi ela que me ajudou a juntar o dinheiro para vir para Portugal."
+    },
+    {
+     "caixa": "Era ela que insistia para eu voltar para a massagem. Em 2026, saímos de *1.500 € para 7.000 €* por mês."
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 800,
+   "blocos": [
+    {
+     "caixa": "A mulher certa não te segura. *Ela te empurra para frente.*",
+     "tam": 54
+    },
+    {
+     "caixa": "Quem caminha com a pessoa errada gasta a energia brigando em casa. Quem tem a certa *prospera.*"
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "escurecer": 0.42,
+   "y": 740,
+   "blocos": [
+    {
+     "branco": "Antes de escolher o negócio, escolha bem *quem vai caminhar do seu lado.*",
+     "tam": 54
+    },
+    {
+     "caixa": "Marque aqui quem está do seu lado desde o começo ❤️"
+    }
+   ]
+  }
+ ]
+}
