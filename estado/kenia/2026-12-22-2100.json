@@ -1,0 +1,30 @@
+{
+ "foto": "/home/claude/fotos-kenia/IMG_9331.jpg",
+ "foto_drive": "1NBKPUnlKeOMIT7-kZi7FLeNwnZbNhDAi (109APPLE/IMG_9331.JPG, 1200x1600, rashguard preta e luva, olhar sério, academia)",
+ "saida": "posts/2026-12-22/kenia-2100",
+ "horario": "18:00",
+ "cortes": {"largo": [0, 60, 1200], "medio": [60, 120, 1000], "perto": [150, 160, 840]},
+ "slides": [
+  {"corte": "largo", "y": 800, "blocos": [
+   {"caixa": "Eu trabalhava 12 horas num restaurante e, no fim de semana, ainda ia para um clube até as 8 da manhã por 60 €.", "tam": 46},
+   {"caixa": "Você diz que está *cansado demais* para responder cliente.", "tam": 54}]},
+  {"corte": "medio", "y": 840, "blocos": [
+   {"caixa": "Saía do restaurante à meia-noite e entrava no clube. Saía do clube às 8 da manhã.", "tam": 48},
+   {"caixa": "Eu não tinha escolha. *Você tem.* E escolhe o sofá.", "tam": 52}]},
+  {"corte": "perto", "y": 860, "blocos": [
+   {"caixa": "Você não está cansado de trabalhar.", "tam": 52},
+   {"caixa": "Está cansado de trabalhar *sem resultado.* E isso se resolve com cliente, não com descanso.", "tam": 48}]},
+  {"corte": "medio", "y": 800, "blocos": [
+   {"caixa": "Mensagem sem resposta há 3 dias. Orçamento que você não cobrou. Cliente antigo que você nunca mais chamou.", "tam": 46},
+   {"caixa": "Isso não é cansaço. É *dinheiro parado* no seu celular.", "tam": 52}]},
+  {"corte": "largo", "y": 820, "blocos": [
+   {"caixa": "Em 2026 eu parei de vender as minhas noites. Montei a Lisboa Massagem e a MedPortugal.", "tam": 48},
+   {"caixa": "Este ano as duas já fizeram *48.000 €.* Não foi descanso. Foi cliente.", "tam": 50}]},
+  {"corte": "perto", "y": 860, "blocos": [
+   {"caixa": "Se você tivesse de trabalhar a noite inteira por 60 €, ainda deixaria *cliente sem resposta?*", "tam": 48},
+   {"caixa": "Dá 2 toques na tela se tem mensagem parada agora ❤️", "tam": 48}]},
+  {"corte": "perto", "escurecer": 0.42, "y": 740, "blocos": [
+   {"branco": "O seu cansaço não paga boleto. *Cliente paga.*", "tam": 62},
+   {"caixa": "Comente *CLIENTES* e eu te mostro qual mensagem responder primeiro 🔥", "tam": 50}]}
+ ]
+}

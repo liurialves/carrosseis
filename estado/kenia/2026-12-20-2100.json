@@ -1,0 +1,137 @@
+{
+ "foto": "/home/claude/fotos-kenia/42.jpg",
+ "foto_drive": "1YTj404nYbxFo3_b8hKQs9rsd5QBQYaWg (42-aeronautica-flexao-chuva-WM, 1280x853 ampliada 2x, crédito Robério Castro Fotografia)",
+ "saida": "posts/2026-12-20/kenia-2100",
+ "cortes": {
+  "largo": [
+   800,
+   290,
+   1000
+  ],
+  "medio": [
+   820,
+   320,
+   880
+  ],
+  "perto": [
+   860,
+   340,
+   790
+  ]
+ },
+ "slides": [
+  {
+   "corte": "largo",
+   "y": 830,
+   "blocos": [
+    {
+     "caixa": "Comprei um carro de 450 €. Só ligava *empurrando.*",
+     "tam": 54
+    },
+    {
+     "caixa": "Você empurra o seu negócio todo dia e chama isso *de rotina.*",
+     "tam": 54
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 820,
+   "blocos": [
+    {
+     "caixa": "Fiat Punto de 1996. Durou 2 meses: o motor aqueceu e o cabo das mudanças partiu.",
+     "tam": 48
+    },
+    {
+     "caixa": "Eu sabia que o meu estava quebrado. *Você ainda não admitiu.*",
+     "tam": 50
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 880,
+   "blocos": [
+    {
+     "caixa": "O seu negócio só anda no dia em que você empurra.",
+     "tam": 50
+    },
+    {
+     "caixa": "Parou de correr atrás, *parou de entrar cliente.*",
+     "tam": 52
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 820,
+   "blocos": [
+    {
+     "caixa": "Segunda você posta. Quarta cansa. Sexta descobre que a semana que vem está vazia.",
+     "tam": 48
+    },
+    {
+     "caixa": "Na segunda, empurra *tudo de novo.*",
+     "tam": 52
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 880,
+   "blocos": [
+    {
+     "caixa": "Aí você troca o logo, a foto do perfil e a cor do story.",
+     "tam": 50
+    },
+    {
+     "caixa": "Pintou o carro. *E o motor continua morto.*",
+     "tam": 52
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 820,
+   "blocos": [
+    {
+     "caixa": "Em 2026 eu parei de empurrar e montei uma plataforma. Hoje ela tem *mais de 90 terapeutas.*",
+     "tam": 48
+    },
+    {
+     "caixa": "Ela recebe visita mesmo quando eu estou *atendendo.*",
+     "tam": 50
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 860,
+   "blocos": [
+    {
+     "caixa": "Se você largar o volante por uma semana, o seu negócio anda *ou encosta?*",
+     "tam": 50
+    },
+    {
+     "caixa": "Dá 2 toques na tela se ele encosta ❤️",
+     "tam": 48
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "escurecer": 0.42,
+   "y": 740,
+   "blocos": [
+    {
+     "branco": "Carro quebrado a gente empurra até a oficina. *Você empurra há anos.*",
+     "tam": 58
+    },
+    {
+     "caixa": "Comente *CLIENTES* e eu te mostro onde o seu motor parou 🔥",
+     "tam": 50
+    }
+   ]
+  }
+ ]
+}

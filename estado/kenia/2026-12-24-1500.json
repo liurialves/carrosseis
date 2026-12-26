@@ -1,0 +1,148 @@
+{
+ "foto": "/home/claude/fotos-kenia/68-lisboa-castelo-arco-1.jpg",
+ "foto_drive": "1ZeXadfgd7lGJOswqR-rddZk40bt0iMN1 (68-lisboa-castelo-arco-1.jpg, 1440x1920, arco do Castelo de São Jorge, camisola cinzenta)",
+ "saida": "posts/2026-12-24/kenia-1500",
+ "horario": "15:00",
+ "cortes": {
+  "largo": [
+   305,
+   795,
+   900
+  ],
+  "medio": [
+   405,
+   921,
+   700
+  ],
+  "perto": [
+   480,
+   975,
+   550
+  ]
+ },
+ "slides": [
+  {
+   "corte": "largo",
+   "y": 800,
+   "blocos": [
+    {
+     "caixa": "Responder o preço rápido está te fazendo perder *cliente.*",
+     "tam": 58
+    },
+    {
+     "caixa": "Quem manda só o número vira comparação. E na comparação, ganha o mais barato.",
+     "tam": 46
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 840,
+   "blocos": [
+    {
+     "caixa": "Da próxima vez que perguntarem \"quanto custa?\", faça isso...",
+     "tam": 50
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 800,
+   "blocos": [
+    {
+     "caixa": "Não mande o número na primeira mensagem.",
+     "tam": 50
+    },
+    {
+     "caixa": "Pergunte antes: o que você quer *resolver?*",
+     "tam": 50
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 800,
+   "blocos": [
+    {
+     "caixa": "Repita o problema com as palavras dele.",
+     "tam": 50
+    },
+    {
+     "caixa": "Exemplo: você quer voltar a treinar sem dor no *joelho.*",
+     "tam": 48
+    }
+   ]
+  },
+  {
+   "corte": "largo",
+   "y": 780,
+   "blocos": [
+    {
+     "caixa": "Diga o que está incluído antes do preço.",
+     "tam": 50
+    },
+    {
+     "caixa": "Avaliação, plano, acompanhamento. O cliente precisa ver o *valor* primeiro.",
+     "tam": 46
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 780,
+   "blocos": [
+    {
+     "caixa": "Só então diga o preço. Uma vez, sem pedir desculpa.",
+     "tam": 50
+    },
+    {
+     "caixa": "Nada de \"é só\" nem \"posso fazer menos\". Isso é *medo.*",
+     "tam": 48
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 780,
+   "blocos": [
+    {
+     "caixa": "Termine com uma pergunta de agenda, não com \"qualquer coisa, me chama\".",
+     "tam": 46
+    },
+    {
+     "caixa": "Pergunte: fica melhor para você terça ou *quinta?*",
+     "tam": 50
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 820,
+   "blocos": [
+    {
+     "caixa": "Antes de responder o próximo \"quanto custa\"...",
+     "tam": 50
+    },
+    {
+     "caixa": "dá 2 toques na tela ❤️",
+     "tam": 52
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "escurecer": 0.42,
+   "y": 720,
+   "blocos": [
+    {
+     "branco": "Preço sem valor é só um *número.*",
+     "tam": 64
+    },
+    {
+     "caixa": "Envia para o amigo que responde o preço em 3 segundos 🔥",
+     "tam": 50
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "saida": "posts/2026-12-20/classico-1500",
+ "hook": "Você fatura o mesmo que no ano passado? Então você ficou mais pobre.",
+ "hook_hl": "Então você ficou mais pobre.",
+ "slides": [
+  [
+   "O número ficou igual. As contas, não.",
+   "O mercado, o combustível e o aluguel não esperaram por você. Entra o mesmo dinheiro e ele compra menos.",
+   "Quem fica parado anda para trás."
+  ],
+  [
+   "Faça a conta do seu ano.",
+   "Exemplo ilustrativo: você faturava 2.500 € por mês e continua em 2.500 €. Só que hoje gasta 150 € a mais todo mês.",
+   "São 1.800 € a menos no seu ano."
+  ],
+  [
+   "Faturou menos? Pare de culpar o mercado.",
+   "Abra a lista de clientes e marque quem sumiu desde janeiro. O buraco tem nome e telefone.",
+   "Chame três deles amanhã cedo."
+  ],
+  [
+   "Faturou igual? Você está no pior lugar.",
+   "Dá para pagar as contas, então você não muda nada. Foi assim que o ano inteiro passou.",
+   "O seu conforto está saindo caro."
+  ],
+  [
+   "Faturou mais? Olhe as horas.",
+   "Se entrou mais dinheiro porque você trabalhou o dobro, o seu preço por hora continua o mesmo.",
+   "Você só vendeu mais cansaço."
+  ],
+  [
+   "Faça isso hoje, em cinco minutos.",
+   "Escreva quanto entrou em novembro de 2025 e em novembro de 2026. Do lado, escreva o que você mudou no negócio entre um e outro.",
+   "Se o lado ficou vazio, achou o problema."
+  ],
+  [
+   "Eu fiquei dois anos no mesmo lugar.",
+   "Dois anos de Uber em Portugal. Em 2026 voltei para a massagem, criei sites e saí de 1.500 € para 7.000 € por mês.",
+   "Dê dois toques se você já ficou parado assim."
+  ],
+  [
+   "Subiu, ficou igual ou caiu?",
+   "Comente só uma palavra: SUBIU, IGUAL ou CAIU.",
+   "Envie para o amigo que todo dezembro promete mudar."
+  ]
+ ],
+ "images": {
+  "cover": "/home/claude/fotos-kenia/c1.jpg",
+  "2": "/home/claude/fotos-kenia/c2.jpg",
+  "3": "/home/claude/fotos-kenia/c3.jpg",
+  "4": "/home/claude/fotos-kenia/c4.jpg",
+  "5": "/home/claude/fotos-kenia/c5.jpg",
+  "6": "/home/claude/fotos-kenia/c6.jpg",
+  "7": "/home/claude/fotos-kenia/c7.jpg",
+  "8": "/home/claude/fotos-kenia/c8.jpg",
+  "9": "/home/claude/fotos-kenia/c9.jpg"
+ }
+}

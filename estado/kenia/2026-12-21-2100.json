@@ -1,0 +1,33 @@
+{
+ "foto": "/home/claude/fotos-kenia/IMG_9544.jpg",
+ "foto_drive": "1cYtD6EH7kBd9jdwbWkhclstXzdmu7iyC (109APPLE/IMG_9544.JPG, 2160x3840, selfie na academia, camiseta verde-oliva, headset, olhar sério)",
+ "saida": "posts/2026-12-21/kenia-2100",
+ "horario": "18:00",
+ "cortes": {"largo": [0, 600, 2160], "medio": [100, 690, 2000], "perto": [200, 770, 1860]},
+ "slides": [
+  {"corte": "largo", "y": 870, "blocos": [
+   {"caixa": "Todo mês eu pedia dinheiro emprestado para fechar a conta.", "tam": 54},
+   {"caixa": "Você faz igual. Só que pede *ao cartão.*", "tam": 58}]},
+  {"corte": "medio", "y": 870, "blocos": [
+   {"caixa": "Eu precisava de 800 a 900 € por mês. Recebia 700 €. Um gerente amigo cobria o buraco.", "tam": 48},
+   {"caixa": "Eu era empregado. Você é o dono. *E o buraco é o mesmo.*", "tam": 50}]},
+  {"corte": "perto", "y": 900, "blocos": [
+   {"caixa": "Faltou dinheiro este mês? Foi para o cartão. E você ainda diz que está *investindo.*", "tam": 48},
+   {"caixa": "Você está pagando juros para *continuar aberto.*", "tam": 50}]},
+  {"corte": "medio", "y": 870, "blocos": [
+   {"caixa": "Um dia esse amigo me deu 100 € de presente. *Eu chorei.*", "tam": 50},
+   {"caixa": "O banco nunca vai te dar 100 €. Ele vai buscar os seus, *com juros.*", "tam": 50}]},
+  {"corte": "perto", "y": 900, "blocos": [
+   {"caixa": "Dinheiro emprestado nunca fechou a minha conta.", "tam": 50},
+   {"caixa": "Só empurrava o buraco para o mês seguinte. *O seu limite faz a mesma coisa.*", "tam": 50}]},
+  {"corte": "largo", "y": 860, "blocos": [
+   {"caixa": "Em 2026 eu fui vender massagem e sites. De 1.500 € cheguei a *7.000 € por mês.*", "tam": 50},
+   {"caixa": "Nenhum banco fez isso por mim. *Cliente fez.*", "tam": 52}]},
+  {"corte": "perto", "y": 900, "blocos": [
+   {"caixa": "Se cortarem o seu limite amanhã, o seu negócio *chega ao fim de janeiro?*", "tam": 50},
+   {"caixa": "Dá 2 toques na tela se essa doeu ❤️", "tam": 48}]},
+  {"corte": "perto", "escurecer": 0.42, "y": 760, "blocos": [
+   {"branco": "O seu limite não está baixo. *A sua agenda está vazia.*", "tam": 60},
+   {"caixa": "Comente *CLIENTES* e eu te mostro por onde começar a encher 🔥", "tam": 50}]}
+ ]
+}

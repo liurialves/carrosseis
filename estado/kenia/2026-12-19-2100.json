@@ -1,0 +1,137 @@
+{
+ "foto": "/home/claude/fotos-kenia/transporte2.jpg",
+ "foto_drive": "1idfq-jbbPwqbfENyM8k_f56BFrL_-1eR (E9BECFF7, selfie séria no transporte; texto do story removido)",
+ "saida": "posts/2026-12-19/kenia-2100",
+ "cortes": {
+  "largo": [
+   0,
+   400,
+   828
+  ],
+  "medio": [
+   50,
+   430,
+   730
+  ],
+  "perto": [
+   80,
+   450,
+   660
+  ]
+ },
+ "slides": [
+  {
+   "corte": "largo",
+   "y": 800,
+   "blocos": [
+    {
+     "caixa": "Passei 3 meses comendo *pizza e lasanha de supermercado.*",
+     "tam": 54
+    },
+    {
+     "caixa": "Você pede delivery e diz que não tem dinheiro *para anunciar.*",
+     "tam": 54
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 850,
+   "blocos": [
+    {
+     "caixa": "Vim sozinho para Portugal, com 300 € no bolso. Nem cortar o cabelo eu podia.",
+     "tam": 50
+    },
+    {
+     "caixa": "E você, sabe para onde foi *o seu dinheiro ontem?*",
+     "tam": 52
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 880,
+   "blocos": [
+    {
+     "caixa": "Abra o extrato. Some delivery, assinatura e compra por impulso.",
+     "tam": 48
+    },
+    {
+     "caixa": "Aí está o anúncio que você *jura que não pode pagar.*",
+     "tam": 50
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 850,
+   "blocos": [
+    {
+     "caixa": "Exemplo: 5 € por dia fora de casa são 150 € por mês.",
+     "tam": 50
+    },
+    {
+     "caixa": "Você comeu o seu anúncio. *E ainda deixou gorjeta.*",
+     "tam": 52
+    }
+   ]
+  },
+  {
+   "corte": "largo",
+   "y": 800,
+   "blocos": [
+    {
+     "caixa": "Depois diz que o negócio não cresce por falta de investimento.",
+     "tam": 50
+    },
+    {
+     "caixa": "O dinheiro passou pela sua mão. *Você escolheu outra coisa.*",
+     "tam": 52
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 850,
+   "blocos": [
+    {
+     "caixa": "Na segunda metade de outubro coloquei 252 € em anúncios.",
+     "tam": 48
+    },
+    {
+     "caixa": "Voltaram *1.755 € em atendimentos.* Eu escolhi onde colocar o meu dinheiro.",
+     "tam": 48
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 880,
+   "blocos": [
+    {
+     "caixa": "Durante 30 dias, corte um gasto e mande esse valor *para o seu negócio.*",
+     "tam": 48
+    },
+    {
+     "caixa": "Dá 2 toques na tela se você já sabe qual gasto é ❤️",
+     "tam": 46
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "escurecer": 0.42,
+   "y": 760,
+   "blocos": [
+    {
+     "branco": "Se nem você coloca dinheiro no seu negócio, *por que o cliente colocaria?*",
+     "tam": 58
+    },
+    {
+     "caixa": "Comente *CLIENTES* e eu te mostro como fazer o seu primeiro anúncio 🔥",
+     "tam": 50
+    }
+   ]
+  }
+ ]
+}

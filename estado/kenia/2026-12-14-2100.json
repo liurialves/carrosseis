@@ -1,0 +1,16 @@
+{
+ "foto": "/home/claude/fotos-kenia/IMG_9149.jpg",
+ "foto_drive": "15_2-H8xLneIMCLEOuYa_G8PWC-Ve8PzF (109APPLE/IMG_9149.JPG, 640x640, retrato de estúdio, camisa preta, braços cruzados, olhar sério)",
+ "saida": "posts/2026-12-14/kenia-2100",
+ "cortes": {"largo": [64, 0, 512], "medio": [100, 0, 440], "perto": [130, 20, 380]},
+ "slides": [
+  {"corte": "largo", "y": 860, "blocos": [{"caixa": "Você cobra pouco porque acha que não vale mais. *E o cliente concorda com você.*", "tam": 56}]},
+  {"corte": "medio", "y": 820, "blocos": [{"caixa": "Você baixa o preço antes de o cliente pedir. Dá desconto para não ouvir um não."}, {"caixa": "Isso não é estratégia. É *medo com tabela de preço.*", "tam": 54}]},
+  {"corte": "perto", "y": 880, "blocos": [{"caixa": "Preço baixo não atrai cliente bom.", "tam": 54}, {"caixa": "Atrai quem vai *pedir mais desconto.*", "tam": 54}]},
+  {"corte": "medio", "y": 820, "blocos": [{"caixa": "Eu já vivi do valor que outros decidiam para a minha hora."}, {"caixa": "Precisava de 900 € por mês para viver. Recebia *700 €.*"}]},
+  {"corte": "perto", "y": 860, "blocos": [{"caixa": "Doze horas no restaurante. No fim de semana, extra num clube da meia-noite às 8 da manhã."}, {"caixa": "Por *60 € a noite.*", "tam": 56}]},
+  {"corte": "medio", "y": 820, "blocos": [{"caixa": "Em 2026 parei de vender cansaço e montei uma oferta com preço que eu defendo."}, {"caixa": "Massagem e sites: de 1.500 € para *7.000 € por mês.*"}]},
+  {"corte": "largo", "y": 800, "blocos": [{"caixa": "Responda com sinceridade:", "tam": 52}, {"caixa": "Se você subir o preço amanhã, quantos clientes ficam? Se a resposta te assusta, o problema não é o preço. *É o que você entrega.*"}]},
+  {"corte": "perto", "escurecer": 0.42, "y": 740, "blocos": [{"branco": "Quem não defende o próprio preço *trabalha para o cliente.*", "tam": 58}, {"caixa": "Comente *CLIENTES* e eu te mostro como cobrar o que você vale 🔥"}]}
+ ]
+}

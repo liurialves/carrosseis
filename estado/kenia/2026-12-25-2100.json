@@ -1,0 +1,30 @@
+{
+ "foto": "/home/claude/fotos-kenia/IMG_9149.jpg",
+ "foto_drive": "15_2-H8xLneIMCLEOuYa_G8PWC-Ve8PzF (IMG_9149.JPG, 640x640, retrato de estúdio, camisa preta, braços cruzados, olhar sério; última vez em 14/12)",
+ "saida": "posts/2026-12-25/kenia-2100",
+ "horario": "18:00",
+ "cortes": {"largo": [64, 0, 512], "medio": [100, 0, 440], "perto": [130, 20, 380]},
+ "slides": [
+  {"corte": "largo", "y": 780, "blocos": [
+    {"caixa": "Eu sabia fazer massagem desde 2017. Em Portugal, fui dirigir *Uber.*", "tam": 52},
+    {"caixa": "Você faz igual: tem o que vender e esconde. Isso não é humildade. É *medo.*", "tam": 48}]},
+  {"corte": "medio", "y": 800, "blocos": [
+    {"caixa": "Restaurante, extra num clube de madrugada, 2 anos de Uber.", "tam": 50},
+    {"caixa": "E a habilidade que podia mudar a minha vida ficou *parada.*", "tam": 48}]},
+  {"corte": "perto", "y": 820, "blocos": [
+    {"caixa": "A minha esposa insistia. Eu deixava para depois.", "tam": 50},
+    {"caixa": "Deixar para depois tem outro nome: *medo* com agenda.", "tam": 48}]},
+  {"corte": "medio", "y": 800, "blocos": [
+    {"caixa": "Você tem um serviço que resolve o problema do cliente.", "tam": 48},
+    {"caixa": "E passa o mês postando frase bonita em vez de *oferecer.*", "tam": 48}]},
+  {"corte": "largo", "y": 800, "blocos": [
+    {"caixa": "Em 2026 eu parei de esconder.", "tam": 52},
+    {"caixa": "Massagem e sites. Saí de 1.500 € para 7.000 € por *mês.*", "tam": 48}]},
+  {"corte": "perto", "y": 840, "blocos": [
+    {"caixa": "Se você já sabe o que está escondendo...", "tam": 50},
+    {"caixa": "dá 2 toques na tela ❤️", "tam": 52}]},
+  {"corte": "perto", "escurecer": 0.42, "y": 740, "blocos": [
+    {"branco": "Habilidade parada não paga *conta.*", "tam": 62},
+    {"caixa": "Comente *CLIENTES* e eu te mostro como oferecer o que você já sabe fazer 🔥", "tam": 46}]}
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "foto": "/home/claude/fotos-kenia/dunas-punhos-camisa-preta-1.jpg",
+ "foto_drive": "assets/fotos-liuri/dunas-punhos-camisa-preta-1.jpg (1350x1800, nas dunas, camisa preta aberta, punhos erguidos)",
+ "saida": "posts/2026-12-23/kenia-1500",
+ "horario": "12:00",
+ "cortes": {"largo": [150, 0, 1200], "medio": [306, 63, 900], "perto": [406, 113, 700]},
+ "slides": [
+  {"corte": "largo", "y": 780, "blocos": [
+   {"caixa": "Meta de Ano Novo é só um jeito *bonito* de adiar.", "tam": 60},
+   {"caixa": "Você escreve a mesma lista todo dezembro. E chega em março igual.", "tam": 50}]},
+  {"corte": "medio", "y": 820, "blocos": [
+   {"caixa": "Se você vai passar esta semana escrevendo metas para 2027, faça isso antes...", "tam": 50}]},
+  {"corte": "perto", "y": 780, "blocos": [
+   {"caixa": "Jogue fora a lista de 10 metas.", "tam": 52},
+   {"caixa": "Escolha *um número* só: quantos clientes novos você quer por mês.", "tam": 48}]},
+  {"corte": "medio", "y": 780, "blocos": [
+   {"caixa": "Divida esse número pelas semanas do mês.", "tam": 50},
+   {"caixa": "Exemplo: 8 clientes por mês são *2 por semana.*", "tam": 50}]},
+  {"corte": "perto", "y": 760, "blocos": [
+   {"caixa": "Agora veja quantas conversas você precisa para fechar 1 cliente.", "tam": 48},
+   {"caixa": "Se fecha 1 em cada 5, são *10 conversas* por semana. Esse é o seu trabalho.", "tam": 46}]},
+  {"corte": "largo", "y": 780, "blocos": [
+   {"caixa": "Escreva hoje 10 nomes para chamar no dia 26.", "tam": 50},
+   {"caixa": "Cliente antigo, orçamento parado, quem pediu o preço e *sumiu.*", "tam": 48}]},
+  {"corte": "medio", "y": 800, "blocos": [
+   {"caixa": "Não espere a segunda-feira nem o dia 2 de janeiro.", "tam": 50},
+   {"caixa": "Quem começa no dia 26 entra em janeiro com *cliente na agenda.*", "tam": 48}]},
+  {"corte": "perto", "y": 820, "blocos": [
+   {"caixa": "Antes de escrever mais uma meta...", "tam": 50},
+   {"caixa": "dá 2 toques na tela ❤️", "tam": 52}]},
+  {"corte": "perto", "escurecer": 0.42, "y": 720, "blocos": [
+   {"branco": "Meta sem número é só *desejo.*", "tam": 64},
+   {"caixa": "Envia para o amigo que já está escrevendo a lista de *2027* 🔥", "tam": 50}]}
+ ]
+}

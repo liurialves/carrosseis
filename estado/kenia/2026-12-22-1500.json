@@ -1,0 +1,35 @@
+{
+ "foto": "/home/claude/fotos-kenia/e0bfb42e.jpg",
+ "foto_drive": "1sQpoW-4ihQ9et4DOmxJ1TpPq2MrFKfoi (fotos/e0bfb42e-f2a5-4695-ba51-ec0d22556f84.jpg, 1440x1920, miradouro do Castelo de São Jorge, suéter azul)",
+ "saida": "posts/2026-12-22/kenia-1500",
+ "horario": "12:00",
+ "cortes": {"largo": [120, 420, 1200], "medio": [210, 480, 1000], "perto": [300, 520, 820]},
+ "slides": [
+  {"corte": "largo", "y": 800, "blocos": [
+   {"caixa": "Desconto não traz cliente.", "tam": 62},
+   {"caixa": "Traz *cliente ruim.* E você ainda paga para atender.", "tam": 54}]},
+  {"corte": "medio", "y": 820, "blocos": [
+   {"caixa": "Se a agenda está fraca e a sua primeira ideia é baixar o preço, faça isso antes...", "tam": 50}]},
+  {"corte": "perto", "y": 780, "blocos": [
+   {"caixa": "Pegue os últimos 10 clientes que entraram com desconto.", "tam": 50},
+   {"caixa": "Conte quantos voltaram pagando o *preço cheio.*", "tam": 50}]},
+  {"corte": "medio", "y": 760, "blocos": [
+   {"caixa": "Faça a conta de um atendimento: quanto entra, quanto sai e *quanto sobra.*", "tam": 48},
+   {"caixa": "Exemplo: serviço de 50 € com 15 € de margem. Um desconto de 10 € leva *dois terços* do lucro.", "tam": 46}]},
+  {"corte": "perto", "y": 780, "blocos": [
+   {"caixa": "Quando pedirem desconto, não mexa no preço.", "tam": 50},
+   {"caixa": "Ofereça um *bônus* que custa pouco para você e vale muito para o cliente.", "tam": 48}]},
+  {"corte": "largo", "y": 780, "blocos": [
+   {"caixa": "Personal: uma avaliação extra. Barbearia: a barba no primeiro mês.", "tam": 48},
+   {"caixa": "Coloque prazo de verdade: *até sexta, 5 vagas.*", "tam": 50}]},
+  {"corte": "medio", "y": 800, "blocos": [
+   {"caixa": "Quem vem pelo bônus vem pelo seu serviço.", "tam": 50},
+   {"caixa": "Quem vem pelo desconto vem pelo preço. E vai embora no *primeiro aumento.*", "tam": 48}]},
+  {"corte": "perto", "y": 820, "blocos": [
+   {"caixa": "Antes de você baixar o preço de novo...", "tam": 50},
+   {"caixa": "dá 2 toques na tela ❤️", "tam": 52}]},
+  {"corte": "perto", "escurecer": 0.42, "y": 720, "blocos": [
+   {"branco": "Cliente que chega pelo preço *sai pelo preço.*", "tam": 62},
+   {"caixa": "Envia para o amigo que vive dando *desconto* 🔥", "tam": 50}]}
+ ]
+}
