@@ -1,0 +1,15 @@
+{
+  "foto": "/home/claude/fotos-kenia/flexao-chuva.jpg",
+  "foto_drive": "1YTj404nYbxFo3_b8hKQs9rsd5QBQYaWg (42-aeronautica-flexao-chuva-WM.jpg, 1280x853, crédito Robério Castro Fotografia)",
+  "saida": "posts/2026-12-11/kenia-1500",
+  "cortes": {"largo": [290, 0, 682], "medio": [360, 120, 540], "perto": [400, 170, 440]},
+  "slides": [
+    {"corte": "largo", "y": 860, "blocos": [{"caixa": "Postar todo dia está *afundando* o seu negócio.", "tam": 60}]},
+    {"corte": "medio", "y": 850, "blocos": [{"caixa": "Você posta todo santo dia, bate a meta de conteúdo e se sente produtivo."}, {"caixa": "E o direct continua *vazio.*", "tam": 54}]},
+    {"corte": "perto", "y": 860, "blocos": [{"caixa": "Post sem pedido não vende."}, {"caixa": "É um *diário público* de quem ainda não aprendeu a vender."}]},
+    {"corte": "medio", "y": 800, "blocos": [{"caixa": "Faça isso a partir de amanhã:", "tam": 52}, {"caixa": "1. Poste menos e com intenção: cada post ataca *UMA dor* do seu cliente."}, {"caixa": "2. Termine todo post com *uma palavra* para ele comentar."}]},
+    {"corte": "perto", "y": 830, "blocos": [{"caixa": "3. Comentou? Chama no direct em até 1 hora."}, {"caixa": "Com uma pergunta sobre o problema dele. *Nunca com preço.*"}]},
+    {"corte": "largo", "y": 880, "blocos": [{"caixa": "Salva este post.", "tam": 54}, {"caixa": "Amanhã, quando bater a vontade de postar por postar, você vai precisar dele."}]},
+    {"corte": "perto", "escurecer": 0.4, "y": 740, "blocos": [{"branco": "Quem posta para ser visto ganha curtida. Quem posta para *ser chamado* ganha cliente.", "tam": 56}, {"caixa": "Envia para aquele amigo que posta todo dia e *não vende nada* 🔥"}]}
+  ]
+}

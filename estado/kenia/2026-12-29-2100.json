@@ -1,0 +1,32 @@
+{
+ "foto": "/home/claude/fotos-kenia/IMG_0323.jpg",
+ "foto_drive": "1Usx_f8iAaaMYrunrPtPyr6-ie9nOkJZ3 (aeronautica/IMG_0323.jpeg, 1280x853, sem camisa segurando a farda camuflada, noite, olhar sério, crédito Robério Castro Fotografia; última vez em 14/12)",
+ "saida": "posts/2026-12-29/kenia-2100",
+ "horario": "18:00",
+ "cortes": {"largo": [330, 0, 640], "medio": [380, 20, 560], "perto": [420, 40, 480]},
+ "slides": [
+  {"corte": "largo", "y": 790, "blocos": [
+    {"caixa": "Na Aeronáutica, eu fazia a barba e a cama perfeita todo dia.", "tam": 46},
+    {"caixa": "Você não tem chefe e não responde cliente no mesmo *dia.*", "tam": 46},
+    {"caixa": "Você virou o funcionário que você *demitiria.*", "tam": 54}]},
+  {"corte": "medio", "y": 830, "blocos": [
+    {"caixa": "Ninguém te cobra horário. Ninguém confere a sua entrega.", "tam": 48},
+    {"caixa": "E o seu negócio sente *isso.*", "tam": 52}]},
+  {"corte": "perto", "y": 820, "blocos": [
+    {"caixa": "Lá era grito, correria, troca de farda e bota engraxada.", "tam": 46},
+    {"caixa": "Com vontade ou sem *vontade.*", "tam": 54}]},
+  {"corte": "medio", "y": 830, "blocos": [
+    {"caixa": "Foi ali que eu aprendi:", "tam": 50},
+    {"caixa": "disciplina é rotina chata repetida até virar *resultado.*", "tam": 48}]},
+  {"corte": "largo", "y": 800, "blocos": [
+    {"caixa": "Você posta quando dá vontade. Responde quando lembra.", "tam": 46},
+    {"caixa": "Cobra quando sobra *coragem.*", "tam": 52},
+    {"caixa": "Se fosse seu funcionário, já estava na rua.", "tam": 46}]},
+  {"corte": "perto", "y": 850, "blocos": [
+    {"caixa": "Se você seria demitido por você mesmo...", "tam": 48},
+    {"caixa": "dá 2 toques na tela ❤️", "tam": 52}]},
+  {"corte": "perto", "escurecer": 0.42, "y": 700, "blocos": [
+    {"branco": "Ou você vira o chefe de si mesmo, ou o mercado te *demite.*", "tam": 56},
+    {"caixa": "Comente *CLIENTES* e eu te mostro a rotina mínima que o seu negócio precisa.", "tam": 44}]}
+ ]
+}

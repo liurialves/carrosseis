@@ -1,0 +1,36 @@
+{
+ "foto": "/home/claude/fotos-kenia/42.jpg",
+ "foto_drive": "1YTj404nYbxFo3_b8hKQs9rsd5QBQYaWg (42-aeronautica-flexao-chuva-WM, 1280x853 ampliada 2x, olhar firme, crédito Robério Castro Fotografia; última vez em 20/12)",
+ "saida": "posts/2026-12-31/kenia-1500",
+ "horario": "15:00",
+ "cortes": {"largo": [800, 290, 1000], "medio": [820, 320, 880], "perto": [860, 340, 790]},
+ "slides": [
+  {"corte": "largo", "y": 830, "blocos": [
+    {"caixa": "Ser bom no que você faz não traz *cliente.*", "tam": 54},
+    {"caixa": "Ninguém compra a qualidade que não consegue *ver.*", "tam": 46}]},
+  {"corte": "medio", "y": 830, "blocos": [
+    {"caixa": "Você acha que o trabalho fala por si. Ele não *fala.*", "tam": 48},
+    {"caixa": "Faça isso a partir de hoje...", "tam": 50}]},
+  {"corte": "perto", "y": 860, "blocos": [
+    {"caixa": "Depois de cada atendimento, peça uma frase ao cliente.", "tam": 46},
+    {"caixa": "O que mudou para ele, com as palavras *dele.*", "tam": 50}]},
+  {"corte": "medio", "y": 840, "blocos": [
+    {"caixa": "Peça *autorização* para mostrar.", "tam": 52},
+    {"caixa": "Prova sem autorização queima a confiança que você construiu.", "tam": 44}]},
+  {"corte": "perto", "y": 840, "blocos": [
+    {"caixa": "Troque adjetivo por *fato.*", "tam": 54},
+    {"caixa": "\"Atendimento incrível\" não convence. Quantas vezes o cliente voltou, convence.", "tam": 44}]},
+  {"corte": "largo", "y": 840, "blocos": [
+    {"caixa": "Poste uma prova por semana.", "tam": 50},
+    {"caixa": "Como o cliente chegou e como ele saiu *depois.*", "tam": 48}]},
+  {"corte": "medio", "y": 830, "blocos": [
+    {"caixa": "Junte tudo num destaque chamado *Resultados.*", "tam": 50},
+    {"caixa": "É ali que o cliente desconfiado olha antes de te chamar.", "tam": 44}]},
+  {"corte": "perto", "y": 860, "blocos": [
+    {"caixa": "Se você nunca pediu uma prova ao seu cliente...", "tam": 48},
+    {"caixa": "dá 2 toques na tela ❤️", "tam": 52}]},
+  {"corte": "perto", "escurecer": 0.42, "y": 740, "blocos": [
+    {"branco": "Talento escondido vale o mesmo que talento que não *existe.*", "tam": 58},
+    {"caixa": "Envia para o amigo que é bom demais e vive sem cliente 🔥", "tam": 46}]}
+ ]
+}

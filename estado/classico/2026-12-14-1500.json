@@ -1,0 +1,24 @@
+{
+ "saida": "posts/2026-12-14/classico-1500",
+ "hook": "Cliente fiel não existe. Existe cliente que ainda não recebeu uma proposta melhor.",
+ "hook_hl": "Existe cliente que ainda não recebeu uma proposta melhor.",
+ "slides": [
+  ["Você acha que o cliente volta por carinho.", "Ele volta porque ainda não apareceu ninguém mais perto, mais rápido ou mais atencioso.", "Gostar não segura ninguém. Processo segura."],
+  ["Faça isso: anote a última visita de cada cliente.", "Nome, serviço, data e telefone numa planilha simples. Só isso.", "Quem você não mede, você perde sem perceber."],
+  ["Faça isso: chame quem sumiu há mais de 30 dias.", "Uma mensagem só: \"Faz um mês que não te vejo. Quer que eu guarde um horário esta semana?\"", "Quem some não te odeia. Só esqueceu."],
+  ["Faça isso: marque a próxima sessão antes de o cliente sair.", "Abra a agenda e feche dia e hora ali mesmo.", "Cliente sem próximo horário é cliente à venda."],
+  ["Faça isso: venda pacote, não sessão avulsa.", "Quatro sessões pagas no início do mês valem mais do que quatro promessas de voltar.", "Compromisso pago é compromisso cumprido."],
+  ["Faça isso: pergunte o que quase fez ele ir embora.", "No fim do atendimento: \"O que eu posso melhorar para você nunca precisar procurar outro?\"", "Essa resposta vale mais do que qualquer elogio."],
+  ["Fidelidade não é sentimento. É sistema.", "Salve este post e mande hoje a mensagem dos 30 dias para cinco clientes que sumiram.", "Envie para o amigo que ainda confia na lealdade do cliente."]
+ ],
+ "images": {
+  "cover": "/home/claude/fotos-kenia/IMG_0323.jpg",
+  "2": "/home/claude/carrosseis/assets/fotos-liuri/dunas-punhos-camisa-preta-1.jpg",
+  "3": "/home/claude/carrosseis/assets/fotos-liuri/video-rotina-13s.jpg",
+  "4": "/home/claude/carrosseis/assets/fotos-liuri/lagoa-biceps-de-frente-editada.jpg",
+  "5": "/home/claude/carrosseis/assets/fotos-liuri/video-rotina-4s.jpg",
+  "6": "/home/claude/carrosseis/assets/fotos-liuri/dunas-punhos-camisa-preta-3.jpg",
+  "7": "/home/claude/carrosseis/assets/fotos-liuri/video-rotina-1s.jpg",
+  "8": "/home/claude/carrosseis/assets/fotos-liuri/video-rotina-9s.jpg"
+ }
+}

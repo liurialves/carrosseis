@@ -1,0 +1,35 @@
+{
+ "foto": "/home/claude/fotos-kenia/78-lisboa-cafe-casaco-escuro.jpg",
+ "foto_drive": "1dXS5IfL_-pC23LHNNKCaryzzFj2RMOgP (78-lisboa-cafe-casaco-escuro.jpg, 1512x2016, café em Lisboa, casaco escuro; mulher de costas à direita fica fora do recorte)",
+ "saida": "posts/2026-12-25/kenia-1500",
+ "horario": "12:00",
+ "cortes": {"largo": [330, 90, 830], "medio": [400, 120, 700], "perto": [470, 150, 580]},
+ "slides": [
+  {"corte": "largo", "y": 780, "blocos": [
+    {"caixa": "Sua bio inspiradora está espantando *cliente.*", "tam": 58},
+    {"caixa": "Ninguém entra no seu perfil para se inspirar. Entra para saber se você resolve o *problema* dele.", "tam": 44}]},
+  {"corte": "medio", "y": 840, "blocos": [
+    {"caixa": "Abra o seu perfil agora e faça isso...", "tam": 52}]},
+  {"corte": "perto", "y": 800, "blocos": [
+    {"caixa": "Apague a frase motivacional da primeira linha.", "tam": 50},
+    {"caixa": "No lugar, escreva quem você ajuda e o que você *resolve.*", "tam": 48}]},
+  {"corte": "medio", "y": 800, "blocos": [
+    {"caixa": "Exemplo: personal trainer em Lisboa para quem não tem tempo de ir à *academia.*", "tam": 46},
+    {"caixa": "Uma frase. Sem poesia.", "tam": 50}]},
+  {"corte": "largo", "y": 800, "blocos": [
+    {"caixa": "Coloque a cidade ou o bairro.", "tam": 50},
+    {"caixa": "Quem procura serviço procura perto de *casa.*", "tam": 48}]},
+  {"corte": "perto", "y": 780, "blocos": [
+    {"caixa": "Mostre uma prova real.", "tam": 50},
+    {"caixa": "Anos de trabalho, clientes atendidos, um resultado que você pode *provar.*", "tam": 46}]},
+  {"corte": "medio", "y": 780, "blocos": [
+    {"caixa": "Deixe uma ação só.", "tam": 50},
+    {"caixa": "Um link, um botão: *agendar.* Três links confundem quem chegou agora.", "tam": 46}]},
+  {"corte": "perto", "y": 820, "blocos": [
+    {"caixa": "Antes de mexer na sua bio...", "tam": 50},
+    {"caixa": "dá 2 toques na tela ❤️", "tam": 52}]},
+  {"corte": "perto", "escurecer": 0.42, "y": 720, "blocos": [
+    {"branco": "Bio não é diário. É *vitrine.*", "tam": 64},
+    {"caixa": "Envia para o amigo que ainda tem frase motivacional na bio 🔥", "tam": 48}]}
+ ]
+}

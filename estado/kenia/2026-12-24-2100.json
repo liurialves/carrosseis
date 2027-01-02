@@ -1,0 +1,124 @@
+{
+ "foto": "/home/claude/fotos-kenia/IMG_5032.jpg",
+ "foto_drive": "1PPFk6cMrtzkkaiC7Wu8lHvEMHbpJK2iJ (IMG_5032.JPG, 3024x4032, paralelas ao ar livre à noite, sem camisa, esforço)",
+ "saida": "posts/2026-12-24/kenia-2100",
+ "horario": "20:00",
+ "cortes": {
+  "largo": [
+   1000,
+   330,
+   1400
+  ],
+  "medio": [
+   1150,
+   380,
+   1080
+  ],
+  "perto": [
+   1250,
+   450,
+   860
+  ]
+ },
+ "slides": [
+  {
+   "corte": "largo",
+   "y": 820,
+   "blocos": [
+    {
+     "caixa": "Hoje, na ceia, você vai dizer que 2026 foi um ano *difícil.*",
+     "tam": 54
+    },
+    {
+     "caixa": "Não foi difícil. Você ficou *parado* e chamou isso de crise.",
+     "tam": 50
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 820,
+   "blocos": [
+    {
+     "caixa": "Eu sei o que é um ano difícil.",
+     "tam": 52
+    },
+    {
+     "caixa": "Morei num quarto com a minha esposa grávida e o nosso bebê. Foi o ano mais *difícil* da nossa vida.",
+     "tam": 44
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 840,
+   "blocos": [
+    {
+     "caixa": "Eu precisava de 800 a 900 € por mês e recebia 700 €.",
+     "tam": 50
+    },
+    {
+     "caixa": "A conta não fechava. E eu não tinha tempo para reclamar de *crise.*",
+     "tam": 48
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 820,
+   "blocos": [
+    {
+     "caixa": "Você teve 12 meses.",
+     "tam": 54
+    },
+    {
+     "caixa": "Quantos clientes antigos você chamou? Quantos orçamentos parados você *cobrou?*",
+     "tam": 46
+    }
+   ]
+  },
+  {
+   "corte": "largo",
+   "y": 820,
+   "blocos": [
+    {
+     "caixa": "Em 2026 a minha vida mudou. Não foi sorte. Foi atitude.",
+     "tam": 50
+    },
+    {
+     "caixa": "Montei a Lisboa Massagem e a MedPortugal. Hoje a Lisboa Massagem tem mais de *90 terapeutas.*",
+     "tam": 44
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 860,
+   "blocos": [
+    {
+     "caixa": "Se 2027 for igual a 2026, a culpa vai ser de quem?",
+     "tam": 50
+    },
+    {
+     "caixa": "Dá 2 toques na tela se você já sabe a *resposta* ❤️",
+     "tam": 48
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "escurecer": 0.42,
+   "y": 760,
+   "blocos": [
+    {
+     "branco": "Ano difícil não é desculpa. É *aviso.*",
+     "tam": 62
+    },
+    {
+     "caixa": "Comente *CLIENTES* e eu te mostro por onde começar no dia 26 🔥",
+     "tam": 48
+    }
+   ]
+  }
+ ]
+}

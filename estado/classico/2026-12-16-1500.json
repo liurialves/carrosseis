@@ -1,0 +1,58 @@
+{
+ "saida": "posts/2026-12-16/classico-1500",
+ "hook": "O cliente que sumiu não achou caro. Ele só esqueceu de você.",
+ "hook_hl": "Ele só esqueceu de você.",
+ "slides": [
+  [
+   "Ele pediu o preço, você respondeu e ele sumiu.",
+   "Você decidiu que estava caro e deu desconto para o próximo que perguntou.",
+   "Você baixou o seu preço por causa de um silêncio."
+  ],
+  [
+   "Ele leu a sua mensagem no meio do trabalho.",
+   "Depois veio o trânsito, o jantar, os filhos. A conversa desceu na lista e você nunca mais apareceu por lá.",
+   "Ele não te recusou. Você é que parou."
+  ],
+  [
+   "Faça isso no dia seguinte: pergunte.",
+   "Mensagem pronta: \"Oi, Carla. Ficou alguma dúvida sobre o que te enviei ontem?\"",
+   "Uma pergunta curta reabre a conversa."
+  ],
+  [
+   "Faça isso no terceiro dia: mostre um caso.",
+   "Conte em três linhas como um cliente seu começou com o mesmo problema. Use um caso real e peça autorização antes.",
+   "Ele precisa se enxergar ali."
+  ],
+  [
+   "Faça isso no sétimo dia: dê dois horários.",
+   "Mensagem pronta: \"Tenho terça às 18h ou quinta às 10h. Qual fica melhor para você?\"",
+   "\"Qualquer coisa me chama\" não marca ninguém."
+  ],
+  [
+   "Faça isso no fim: encerre com respeito.",
+   "Mensagem pronta: \"Vou encerrar o seu pedido por aqui. Se quiser retomar, é só responder.\"",
+   "Você sai da espera e ele sabe onde te encontrar."
+  ],
+  [
+   "Quantos orçamentos seus estão parados?",
+   "Dê dois toques na tela se você acabou de pensar em um nome.",
+   "Esse nome ainda pode virar cliente."
+  ],
+  [
+   "Antes de baixar o preço, insista com educação.",
+   "Salve este post e copie os textos ainda hoje.",
+   "Envie para quem vive dizendo que todo cliente acha caro."
+  ]
+ ],
+ "images": {
+  "cover": "/home/claude/fotos-kenia/0385c.jpg",
+  "2": "/home/claude/fotos-kenia/hoc.jpg",
+  "3": "/home/claude/fotos-kenia/r13c.jpg",
+  "4": "/home/claude/fotos-kenia/9544c.jpg",
+  "5": "/home/claude/fotos-kenia/9331c.jpg",
+  "6": "/home/claude/fotos-kenia/r9c.jpg",
+  "7": "/home/claude/carrosseis/assets/fotos-liuri/dunas-punhos-camisa-preta-1.jpg",
+  "8": "/home/claude/carrosseis/assets/fotos-liuri/selfie-sem-camisa-serio.jpg",
+  "9": "/home/claude/fotos-kenia/h11c.jpg"
+ }
+}

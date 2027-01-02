@@ -1,0 +1,124 @@
+{
+ "foto": "/home/claude/fotos-kenia/IMG_9544.jpg",
+ "foto_drive": "1cYtD6EH7kBd9jdwbWkhclstXzdmu7iyC (109APPLE/IMG_9544.JPG, 2160x3840, selfie na academia, camiseta verde-oliva, headset, olhar sério; última vez em 21/12)",
+ "saida": "posts/2026-12-31/kenia-2100",
+ "horario": "20:00",
+ "cortes": {
+  "largo": [
+   0,
+   600,
+   2160
+  ],
+  "medio": [
+   100,
+   690,
+   2000
+  ],
+  "perto": [
+   200,
+   770,
+   1860
+  ]
+ },
+ "slides": [
+  {
+   "corte": "largo",
+   "y": 870,
+   "blocos": [
+    {
+     "caixa": "Hoje você vai brindar a 2027 com o mesmo preço, o mesmo cliente e a mesma *desculpa* de 2026.",
+     "tam": 48
+    },
+    {
+     "caixa": "O calendário vira. Você *não.*",
+     "tam": 54
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 880,
+   "blocos": [
+    {
+     "caixa": "Você vai chamar de \"ano difícil\".",
+     "tam": 50
+    },
+    {
+     "caixa": "Foi um ano inteiro esperando o cliente chegar *sozinho.*",
+     "tam": 48
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 900,
+   "blocos": [
+    {
+     "caixa": "Este ano eu saí de 1.500 € por mês.",
+     "tam": 50
+    },
+    {
+     "caixa": "Em 5 meses, 5.500 €. Hoje, *7.000 € por mês*, com massagem e sites.",
+     "tam": 48
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 880,
+   "blocos": [
+    {
+     "caixa": "Não foi sorte. Não foi o calendário.",
+     "tam": 50
+    },
+    {
+     "caixa": "Foi *atitude.* Eu parei de esperar e fui oferecer.",
+     "tam": 50
+    }
+   ]
+  },
+  {
+   "corte": "largo",
+   "y": 870,
+   "blocos": [
+    {
+     "caixa": "Ano novo não traz cliente *novo.*",
+     "tam": 52
+    },
+    {
+     "caixa": "Quem traz é a mensagem que você manda no dia 2 de janeiro.",
+     "tam": 46
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 900,
+   "blocos": [
+    {
+     "caixa": "Se 2027 for igual a 2026, você aguenta mais um ano *assim?*",
+     "tam": 50
+    },
+    {
+     "caixa": "Dá 2 toques na tela se essa doeu ❤️",
+     "tam": 48
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "escurecer": 0.42,
+   "y": 760,
+   "blocos": [
+    {
+     "branco": "Brinde não enche *agenda.*",
+     "tam": 64
+    },
+    {
+     "caixa": "Comente *CLIENTES* e eu te mostro por onde começar janeiro 🔥",
+     "tam": 50
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "foto": "/home/claude/fotos-kenia/IMG_0291.jpg",
+ "foto_drive": "1u1mzpHcU98eESuUd1C-HvCAZqk4jYif9 (aeronautica/IMG_0291.jpeg, 1280x853, recruta suado, olhar sério à noite, crédito Robério Castro Fotografia; última vez em 20/12)",
+ "saida": "posts/2026-12-28/kenia-2100",
+ "horario": "18:00",
+ "cortes": {"largo": [360, 0, 540], "medio": [420, 10, 470], "perto": [450, 30, 420]},
+ "slides": [
+  {"corte": "largo", "y": 800, "blocos": [
+    {"caixa": "Ninguém comprou e você culpou o *mercado.*", "tam": 58},
+    {"caixa": "O mercado não desistiu. Quem desistiu na primeira tentativa foi *você.*", "tam": 46}]},
+  {"corte": "medio", "y": 830, "blocos": [
+    {"caixa": "Uma oferta. Uma semana. Nenhuma venda.", "tam": 50},
+    {"caixa": "E você já pensa em *desistir.*", "tam": 52}]},
+  {"corte": "perto", "y": 830, "blocos": [
+    {"caixa": "Aos 18 anos, eu perdi os dois empregos ao mesmo tempo.", "tam": 48},
+    {"caixa": "Então fomos *vender.*", "tam": 54}]},
+  {"corte": "medio", "y": 820, "blocos": [
+    {"caixa": "Chinelo decorado, cosmético, joia.", "tam": 50},
+    {"caixa": "Depois, água na praia com uma bicicleta *enferrujada.*", "tam": 48}]},
+  {"corte": "largo", "y": 820, "blocos": [
+    {"caixa": "Foi a água que fez um bom caixa.", "tam": 50},
+    {"caixa": "Não a mais bonita. A que o cliente *precisava.*", "tam": 50}]},
+  {"corte": "perto", "y": 820, "blocos": [
+    {"caixa": "Você testou um preço, um texto e um horário. Uma vez só.", "tam": 46},
+    {"caixa": "Teste até o cliente responder. Não até você *cansar.*", "tam": 50}]},
+  {"corte": "perto", "y": 850, "blocos": [
+    {"caixa": "Se você desistiu de uma oferta este ano...", "tam": 48},
+    {"caixa": "dá 2 toques na tela ❤️", "tam": 52}]},
+  {"corte": "perto", "escurecer": 0.42, "y": 720, "blocos": [
+    {"branco": "Quem testa uma vez não tem um negócio. Tem uma *opinião.*", "tam": 58},
+    {"caixa": "Comente *CLIENTES* e eu te mostro qual oferta testar primeiro 🔥", "tam": 44}]}
+ ]
+}

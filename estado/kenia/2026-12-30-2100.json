@@ -1,0 +1,33 @@
+{
+ "foto": "/home/claude/fotos-kenia/9331.jpg",
+ "foto_drive": "1NBKPUnlKeOMIT7-kZi7FLeNwnZbNhDAi (109APPLE/IMG_9331.JPG, 1200x1600, rashguard preta e luva, olhar sério, academia; última vez em 22/12)",
+ "saida": "posts/2026-12-30/kenia-2100",
+ "horario": "18:00",
+ "cortes": {"largo": [0, 60, 1200], "medio": [60, 120, 1000], "perto": [150, 160, 840]},
+ "slides": [
+  {"corte": "largo", "y": 820, "blocos": [
+    {"caixa": "Você posta todo dia e nunca pediu uma *venda.*", "tam": 54},
+    {"caixa": "Isso não é conteúdo. É um diário que ninguém pediu para *ler.*", "tam": 46}]},
+  {"corte": "medio", "y": 830, "blocos": [
+    {"caixa": "Dica, frase bonita, bastidor. E no fim do post: *nada.*", "tam": 48},
+    {"caixa": "Nenhum preço. Nenhum convite. Nenhum próximo passo.", "tam": 44}]},
+  {"corte": "perto", "y": 840, "blocos": [
+    {"caixa": "Você chama isso de não ser chato.", "tam": 50},
+    {"caixa": "O cliente lê e pensa: depois eu *vejo.*", "tam": 52}]},
+  {"corte": "medio", "y": 820, "blocos": [
+    {"caixa": "De 15 a 31 de outubro, eu coloquei 252 € em anúncios.", "tam": 46},
+    {"caixa": "Voltaram 1.755 € em *atendimentos.*", "tam": 54}]},
+  {"corte": "largo", "y": 820, "blocos": [
+    {"caixa": "Anúncio é pedir a venda para quem nem te *conhece.*", "tam": 50},
+    {"caixa": "E você não pede nem para quem já te segue.", "tam": 46}]},
+  {"corte": "perto", "y": 830, "blocos": [
+    {"caixa": "Seguidor não paga boleto. Convite *paga.*", "tam": 52},
+    {"caixa": "Termine o próximo post com o preço e um \"quer marcar? me chama\".", "tam": 44}]},
+  {"corte": "perto", "y": 860, "blocos": [
+    {"caixa": "Se o seu último post terminou sem convite...", "tam": 48},
+    {"caixa": "dá 2 toques na tela ❤️", "tam": 52}]},
+  {"corte": "medio", "escurecer": 0.42, "y": 700, "blocos": [
+    {"branco": "Quem não pede a venda entrega o cliente para quem *pede.*", "tam": 56},
+    {"caixa": "Comente *CLIENTES* e eu te mostro como terminar um post com um convite que vende.", "tam": 42}]}
+ ]
+}

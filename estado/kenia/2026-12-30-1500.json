@@ -1,0 +1,36 @@
+{
+ "foto": "/home/claude/fotos-kenia/0069.jpg",
+ "foto_drive": "1-rwjYk1j1vC2M3zomrjj3S9KN99Jk4_c (outras/IMG_0069.jpeg, 640x641, retrato de estúdio, camisa preta, braços cruzados, fundo preto, olhar sério; última vez em 18/12 no Clássico)",
+ "saida": "posts/2026-12-30/kenia-1500",
+ "horario": "12:00",
+ "cortes": {"largo": [64, 0, 512], "medio": [95, 8, 450], "perto": [115, 15, 410]},
+ "slides": [
+  {"corte": "largo", "y": 860, "blocos": [
+    {"caixa": "Aumentar o preço em janeiro não vai espantar o seu *cliente.*", "tam": 52},
+    {"caixa": "Cobrar o mesmo de 2026 é pagar para trabalhar em *2027.*", "tam": 46}]},
+  {"corte": "medio", "y": 860, "blocos": [
+    {"caixa": "Aluguel, luz, gasolina e material subiram. Só o seu preço ficou *parado.*", "tam": 46},
+    {"caixa": "Faça isso esta semana...", "tam": 50}]},
+  {"corte": "perto", "y": 850, "blocos": [
+    {"caixa": "Liste tudo o que você vende e o preço de cada um.", "tam": 48},
+    {"caixa": "Marque o que não sobe há mais de um *ano.*", "tam": 52}]},
+  {"corte": "medio", "y": 850, "blocos": [
+    {"caixa": "Comece pelo serviço com mais procura.", "tam": 48},
+    {"caixa": "É onde a sua agenda já prova que vale *mais.*", "tam": 50}]},
+  {"corte": "largo", "y": 850, "blocos": [
+    {"caixa": "Defina o preço novo e escreva o motivo numa frase.", "tam": 48},
+    {"caixa": "Sem pedir *desculpa.*", "tam": 54}]},
+  {"corte": "perto", "y": 840, "blocos": [
+    {"caixa": "Avise os clientes atuais com 15 dias de antecedência.", "tam": 46},
+    {"caixa": "Quem marcar antes da data paga o preço *antigo.*", "tam": 50}]},
+  {"corte": "medio", "y": 860, "blocos": [
+    {"caixa": "Cliente novo já entra no preço *novo.*", "tam": 52},
+    {"caixa": "Sem exceção. Sem \"só desta vez\".", "tam": 46}]},
+  {"corte": "perto", "y": 860, "blocos": [
+    {"caixa": "Antes de mandar o aviso...", "tam": 50},
+    {"caixa": "dá 2 toques na tela ❤️", "tam": 52}]},
+  {"corte": "perto", "escurecer": 0.42, "y": 740, "blocos": [
+    {"branco": "Quem tem medo de cobrar trabalha de graça e ainda *sorri.*", "tam": 58},
+    {"caixa": "Envia para o amigo que cobra o mesmo preço há anos 🔥", "tam": 46}]}
+ ]
+}

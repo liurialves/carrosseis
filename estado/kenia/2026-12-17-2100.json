@@ -1,0 +1,130 @@
+{
+ "foto": "/home/claude/fotos-kenia/9333.jpg",
+ "foto_drive": "15Rh4vDzjy7nmU-Ubac8aoBx9lxFj9jT6 (IMG_9333, rashguard preta e luvas, olhar sério; instrutor fora do recorte)",
+ "saida": "posts/2026-12-17/kenia-2100",
+ "cortes": {
+  "largo": [
+   720,
+   225,
+   770
+  ],
+  "medio": [
+   765,
+   265,
+   680
+  ],
+  "perto": [
+   800,
+   290,
+   590
+  ]
+ },
+ "slides": [
+  {
+   "corte": "largo",
+   "y": 790,
+   "blocos": [
+    {
+     "caixa": "Eu ia ao shopping só para usar *o Wi-Fi.*",
+     "tam": 56
+    },
+    {
+     "caixa": "Você tem internet no bolso e diz que *falta oportunidade.*",
+     "tam": 56
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 850,
+   "blocos": [
+    {
+     "caixa": "Eu e a minha namorada procurávamos ali um jeito de ganhar dinheiro."
+    },
+    {
+     "caixa": "O que a gente tinha dava para *um sorvete só.* A gente dividia.",
+     "tam": 52
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 900,
+   "blocos": [
+    {
+     "caixa": "Você abre o celular o dia inteiro para ver a vida dos outros."
+    },
+    {
+     "caixa": "O seu cliente está ali dentro. E você *passa por ele com o dedo.*",
+     "tam": 52
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 850,
+   "blocos": [
+    {
+     "caixa": "Enfeitamos chinelo com pérola para vender. Depois vendemos cosmético e joia."
+    },
+    {
+     "caixa": "As nossas ideias iam para a rua. As suas *morrem no bloco de notas.*",
+     "tam": 52
+    }
+   ]
+  },
+  {
+   "corte": "largo",
+   "y": 830,
+   "blocos": [
+    {
+     "caixa": "Você já salvou uma pilha de vídeos sobre como conseguir cliente."
+    },
+    {
+     "caixa": "Quantos você *aplicou?*",
+     "tam": 56
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 850,
+   "blocos": [
+    {
+     "caixa": "Hoje mais de 90 terapeutas estão numa plataforma *que eu construí.*",
+     "tam": 52
+    },
+    {
+     "caixa": "Com a mesma internet que você usa para assistir aos outros."
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 880,
+   "blocos": [
+    {
+     "caixa": "Abra agora o tempo de tela do seu celular."
+    },
+    {
+     "caixa": "Quantas dessas horas *trouxeram um cliente?*",
+     "tam": 54
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "escurecer": 0.42,
+   "y": 740,
+   "blocos": [
+    {
+     "branco": "Na sua mão está tudo o que me faltava. *E você usa para se distrair.*",
+     "tam": 58
+    },
+    {
+     "caixa": "Comente *CLIENTES* e eu te mostro como usar o seu Instagram para vender 🔥"
+    }
+   ]
+  }
+ ]
+}

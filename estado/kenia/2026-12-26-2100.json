@@ -1,0 +1,30 @@
+{
+ "foto": "/home/claude/fotos-kenia/IMG_9334.jpg",
+ "foto_drive": "1dkqw9meUvwFI6yBLZdUNHFKPfevqfJaD (IMG_9334.JPG, 1199x1600, guarda de boxe com luvas, rashguard preta, olhar sério; última vez em 15/12)",
+ "saida": "posts/2026-12-26/kenia-2100",
+ "horario": "18:00",
+ "cortes": {"largo": [0, 100, 1199], "medio": [150, 120, 1000], "perto": [280, 150, 850]},
+ "slides": [
+  {"corte": "largo", "y": 760, "blocos": [
+    {"caixa": "Cheguei a Portugal sozinho, com *300 €.*", "tam": 56},
+    {"caixa": "Você tem cliente e telefone na mão e diz que ainda não é o momento. Isso não é prudência. É *desculpa.*", "tam": 44}]},
+  {"corte": "medio", "y": 800, "blocos": [
+    {"caixa": "Nos primeiros 5 meses eu trabalhava 12 horas por dia.", "tam": 50},
+    {"caixa": "E ainda vendia a minha *folga.*", "tam": 50}]},
+  {"corte": "perto", "y": 820, "blocos": [
+    {"caixa": "Eu não esperei o momento certo. Eu não tinha *escolha.*", "tam": 50},
+    {"caixa": "Você tem. E escolhe esperar.", "tam": 50}]},
+  {"corte": "medio", "y": 780, "blocos": [
+    {"caixa": "Espera dinheiro para anunciar. Seguidor para vender. Coragem para cobrar.", "tam": 46},
+    {"caixa": "Enquanto isso, o cliente compra de quem não *esperou.*", "tam": 48}]},
+  {"corte": "largo", "y": 800, "blocos": [
+    {"caixa": "Em 2026, as minhas plataformas somaram 48.000 €.", "tam": 50},
+    {"caixa": "Comecei com o que eu tinha. Não com o que eu *queria.*", "tam": 48}]},
+  {"corte": "perto", "y": 840, "blocos": [
+    {"caixa": "Se o momento certo nunca chegar...", "tam": 50},
+    {"caixa": "dá 2 toques na tela ❤️", "tam": 52}]},
+  {"corte": "perto", "escurecer": 0.42, "y": 720, "blocos": [
+    {"branco": "Esperar também é uma decisão. E ela custa *clientes.*", "tam": 60},
+    {"caixa": "Comente *CLIENTES* e eu te mostro por onde começar com o que você já tem 🔥", "tam": 46}]}
+ ]
+}

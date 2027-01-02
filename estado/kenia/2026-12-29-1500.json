@@ -1,0 +1,35 @@
+{
+ "foto": "/home/claude/fotos-kenia/9333.jpg",
+ "foto_drive": "15Rh4vDzjy7nmU-Ubac8aoBx9lxFj9jT6 (IMG_9333, 1600x1199, rashguard preta e luvas, olhar sério; instrutor fora do recorte; última vez em 17/12)",
+ "saida": "posts/2026-12-29/kenia-1500",
+ "horario": "12:00",
+ "cortes": {"largo": [720, 225, 770], "medio": [765, 265, 680], "perto": [800, 290, 590]},
+ "slides": [
+  {"corte": "largo", "y": 860, "blocos": [
+    {"caixa": "Aceitar qualquer cliente está te deixando sem *cliente.*", "tam": 54},
+    {"caixa": "Quem vende para todo mundo vira o mais barato de *todos.*", "tam": 46}]},
+  {"corte": "medio", "y": 860, "blocos": [
+    {"caixa": "\"Todo mundo\" não é público. É desculpa para não escolher.", "tam": 46},
+    {"caixa": "Faça isso ainda hoje...", "tam": 50}]},
+  {"corte": "perto", "y": 850, "blocos": [
+    {"caixa": "Olhe os clientes que mais pagaram este ano.", "tam": 48},
+    {"caixa": "Escreva o que eles têm em *comum.*", "tam": 52}]},
+  {"corte": "medio", "y": 840, "blocos": [
+    {"caixa": "Escreva uma frase só: \"Eu ajudo quem a resolver o quê.\"", "tam": 46},
+    {"caixa": "Sem \"e também\". Sem *lista.*", "tam": 52}]},
+  {"corte": "largo", "y": 850, "blocos": [
+    {"caixa": "Coloque essa frase na bio e no começo dos seus *posts.*", "tam": 48},
+    {"caixa": "Quem lê precisa pensar: \"isso é para mim\".", "tam": 46}]},
+  {"corte": "perto", "y": 850, "blocos": [
+    {"caixa": "Pedido fora disso? Indique outro profissional.", "tam": 48},
+    {"caixa": "Dizer não também é *posicionamento.*", "tam": 50}]},
+  {"corte": "medio", "y": 870, "blocos": [
+    {"caixa": "O cliente pechincha com o genérico. Com o especialista, ele *marca.*", "tam": 50}]},
+  {"corte": "perto", "y": 860, "blocos": [
+    {"caixa": "Antes de mudar a sua bio...", "tam": 50},
+    {"caixa": "dá 2 toques na tela ❤️", "tam": 52}]},
+  {"corte": "perto", "escurecer": 0.42, "y": 760, "blocos": [
+    {"branco": "Quem serve para todos é trocado por *qualquer um.*", "tam": 60},
+    {"caixa": "Envia para o amigo que atende de tudo e cobra de menos 🔥", "tam": 46}]}
+ ]
+}

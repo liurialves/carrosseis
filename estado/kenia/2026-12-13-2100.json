@@ -1,0 +1,16 @@
+{
+ "foto": "/home/claude/carrosseis/assets/fotos-liuri/selfie-jaqueta-verde.jpg",
+ "foto_drive": "fotos-liuri:selfie-jaqueta-verde.jpg (1200x1600, selfie séria, jaqueta verde)",
+ "saida": "posts/2026-12-13/kenia-2100",
+ "cortes": {"largo": [0, 100, 1200], "medio": [110, 180, 1000], "perto": [190, 230, 860]},
+ "slides": [
+  {"corte": "largo", "y": 860, "blocos": [{"caixa": "Você largou o chefe para virar o *pior chefe que já teve: você mesmo.*", "tam": 58}]},
+  {"corte": "medio", "y": 840, "blocos": [{"caixa": "Você não tira férias. Não tem horário. Não tem salário."}, {"caixa": "E ainda chama isso de *liberdade.*", "tam": 54}]},
+  {"corte": "perto", "y": 880, "blocos": [{"caixa": "O seu antigo chefe pelo menos te pagava no dia certo.", "tam": 52}, {"caixa": "Você *nem isso.*", "tam": 56}]},
+  {"corte": "medio", "y": 800, "blocos": [{"caixa": "Eu entreguei a carta de gerente e decidi não trabalhar mais para ninguém."}, {"caixa": "Fui fazer Uber em Lisboa. Fiquei *dois anos.*"}]},
+  {"corte": "perto", "y": 870, "blocos": [{"caixa": "Sem chefe. Carro com problema. Farto."}, {"caixa": "Eu não era dono de nada. Era *um funcionário sem patrão.*"}]},
+  {"corte": "medio", "y": 800, "blocos": [{"caixa": "Só mudou quando eu parei de vender o meu cansaço e montei *sistema.*"}, {"caixa": "Massagem, sites, Lisboa Massagem e MedPortugal: *48.000 € em 2026.*"}]},
+  {"corte": "largo", "y": 820, "blocos": [{"caixa": "Responda com sinceridade:", "tam": 52}, {"caixa": "Você paga a si mesmo um salário fixo todo mês? Se não paga, você não tem empresa. *Tem um emprego pior.*"}]},
+  {"corte": "perto", "escurecer": 0.42, "y": 760, "blocos": [{"branco": "Patrão que não se paga *não é patrão.*", "tam": 60}, {"caixa": "Comente *CLIENTES* e eu te mostro por onde começar 🔥"}]}
+ ]
+}

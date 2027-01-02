@@ -1,0 +1,35 @@
+{
+ "foto": "/home/claude/fotos-kenia/selfie-jaqueta-verde.jpg",
+ "foto_drive": "1LmQj9qomIouBzZCdacHcRKnNhxvo_ZEC (selfie-jaqueta-verde.jpg, 1200x1600, jaqueta verde, olhar sério; última vez em 19/12)",
+ "saida": "posts/2026-12-28/kenia-1500",
+ "horario": "12:00",
+ "cortes": {"largo": [0, 100, 1200], "medio": [110, 180, 1000], "perto": [190, 230, 860]},
+ "slides": [
+  {"corte": "largo", "y": 860, "blocos": [
+    {"caixa": "Mais seguidor não vai encher a sua *agenda.*", "tam": 58},
+    {"caixa": "Você não vende nem para os que já *tem.*", "tam": 50}]},
+  {"corte": "medio", "y": 850, "blocos": [
+    {"caixa": "Seguidor curte, salva e vai embora sem comprar.", "tam": 48},
+    {"caixa": "Antes de querer mais, faça isso...", "tam": 50}]},
+  {"corte": "perto", "y": 860, "blocos": [
+    {"caixa": "Abra a lista de quem curtiu e comentou nos últimos 30 dias.", "tam": 46},
+    {"caixa": "Separe quem nunca *comprou.*", "tam": 52}]},
+  {"corte": "medio", "y": 840, "blocos": [
+    {"caixa": "Mande uma pergunta. Não mande o *preço.*", "tam": 50},
+    {"caixa": "Exemplo: \"Vi o seu comentário. Isso ainda é um problema para você?\"", "tam": 44}]},
+  {"corte": "largo", "y": 850, "blocos": [
+    {"caixa": "Uma vez por semana, diga nos stories o que você vende.", "tam": 46},
+    {"caixa": "Quanto custa e como *marcar.*", "tam": 52}]},
+  {"corte": "perto", "y": 850, "blocos": [
+    {"caixa": "Conte quantas vendas saíram dessas conversas.", "tam": 48},
+    {"caixa": "Esse número vale mais que o de *seguidores.*", "tam": 50}]},
+  {"corte": "medio", "y": 870, "blocos": [
+    {"caixa": "Perfil que não diz como comprar é vitrine sem *porta.*", "tam": 52}]},
+  {"corte": "perto", "y": 860, "blocos": [
+    {"caixa": "Antes de abrir o direct...", "tam": 50},
+    {"caixa": "dá 2 toques na tela ❤️", "tam": 52}]},
+  {"corte": "perto", "escurecer": 0.42, "y": 760, "blocos": [
+    {"branco": "Seguidor não paga boleto. Quem paga é o *cliente.*", "tam": 60},
+    {"caixa": "Envia para o amigo que posta todo dia e não vende nada 🔥", "tam": 46}]}
+ ]
+}

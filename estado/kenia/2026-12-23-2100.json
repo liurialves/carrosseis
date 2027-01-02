@@ -1,0 +1,30 @@
+{
+ "foto": "/home/claude/fotos-kenia/40-aeronautica-chuva.jpg",
+ "foto_drive": "1dTvahCXcq7KzxYoEnwoAd6cKZGOboeWl (40-aeronautica-chuva-olhar-serio-WM.jpg, 1280x853, crédito Robério Castro Fotografia)",
+ "saida": "posts/2026-12-23/kenia-2100",
+ "horario": "18:00",
+ "cortes": {"largo": [380, 0, 682], "medio": [420, 90, 600], "perto": [455, 140, 520]},
+ "slides": [
+  {"corte": "largo", "y": 850, "blocos": [
+   {"caixa": "Na Aeronáutica eu me preparei para ser escolhido. Fiquei em 13º no teste físico.", "tam": 46},
+   {"caixa": "Você torce para o cliente te escolher. Isso não é negócio. É *loteria.*", "tam": 52}]},
+  {"corte": "medio", "y": 830, "blocos": [
+   {"caixa": "Antes de entrar, eu disse à minha namorada: vou ser escolhido e vou estar entre os melhores.", "tam": 46},
+   {"caixa": "Eu não esperei a vaga. *Me preparei* para ela.", "tam": 52}]},
+  {"corte": "perto", "y": 840, "blocos": [
+   {"caixa": "O seu cliente também aplica um teste.", "tam": 52},
+   {"caixa": "Ele abre o seu perfil, o do concorrente e mais três. E escolhe em *segundos.*", "tam": 48}]},
+  {"corte": "medio", "y": 830, "blocos": [
+   {"caixa": "Perfil sem preço, sem prova, sem um pedido claro.", "tam": 50},
+   {"caixa": "Você não está sendo recusado. Está sendo *eliminado* na primeira fase.", "tam": 50}]},
+  {"corte": "largo", "y": 830, "blocos": [
+   {"caixa": "Em 2026 eu parei de esperar e montei um sistema para ser escolhido.", "tam": 48},
+   {"caixa": "Saí de 1.500 € para *7.000 € por mês* com massagem e sites.", "tam": 50}]},
+  {"corte": "perto", "y": 860, "blocos": [
+   {"caixa": "Se o cliente te comparasse hoje com o concorrente, ele *te escolheria?*", "tam": 48},
+   {"caixa": "Dá 2 toques na tela se a resposta dói ❤️", "tam": 50}]},
+  {"corte": "perto", "escurecer": 0.42, "y": 760, "blocos": [
+   {"branco": "Ninguém escolhe quem *não se preparou.*", "tam": 62},
+   {"caixa": "Comente *CLIENTES* e eu te mostro o que falta para o seu perfil ser escolhido 🔥", "tam": 48}]}
+ ]
+}

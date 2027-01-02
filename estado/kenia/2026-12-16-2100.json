@@ -1,0 +1,129 @@
+{
+ "foto": "/home/claude/fotos-kenia/223c.jpg",
+ "foto_drive": "1oEqMXCqpCRBcLK4Hem2bBPL0A4GVUJKG (223c1e7a, selfie no tatame, rashguard preta, olhar sério)",
+ "saida": "posts/2026-12-16/kenia-2100",
+ "cortes": {
+  "largo": [
+   0,
+   400,
+   900
+  ],
+  "medio": [
+   0,
+   440,
+   800
+  ],
+  "perto": [
+   0,
+   465,
+   730
+  ]
+ },
+ "slides": [
+  {
+   "corte": "largo",
+   "y": 830,
+   "blocos": [
+    {
+     "caixa": "Eu quebrei uma loja pagando *as minhas viagens.*",
+     "tam": 56
+    },
+    {
+     "caixa": "Você está quebrando a sua para pagar *o Natal.*",
+     "tam": 56
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 850,
+   "blocos": [
+    {
+     "caixa": "O cliente pagou de manhã. À noite já virou presente, ceia e fatura do cartão."
+    },
+    {
+     "caixa": "E você ainda chama isso de *faturamento.*",
+     "tam": 54
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 900,
+   "blocos": [
+    {
+     "caixa": "Você não tem salário."
+    },
+    {
+     "caixa": "Você *assalta o próprio caixa* toda semana e se assusta quando ele está vazio.",
+     "tam": 52
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 850,
+   "blocos": [
+    {
+     "caixa": "Eu fiz igual. Ainda era militar quando abri uma loja de moda praia no Brasil."
+    },
+    {
+     "caixa": "Coloquei ali entre *10 e 12 mil reais.*",
+     "tam": 54
+    }
+   ]
+  },
+  {
+   "corte": "largo",
+   "y": 830,
+   "blocos": [
+    {
+     "caixa": "O dinheiro da loja e o da minha casa ficavam *na mesma conta.*"
+    },
+    {
+     "caixa": "A loja vendia. Eu viajava e pagava conta de casa com o dinheiro dela."
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 850,
+   "blocos": [
+    {
+     "caixa": "Veio a Covid e a loja quebrou."
+    },
+    {
+     "caixa": "Eu podia culpar a pandemia até hoje. Mas quem gastou o dinheiro *fui eu.*",
+     "tam": 54
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 880,
+   "blocos": [
+    {
+     "caixa": "Responda sem abrir o aplicativo do banco:",
+     "tam": 52
+    },
+    {
+     "caixa": "Quanto desse saldo é da empresa e quanto é seu? Se você não sabe, *já está misturado.*"
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "escurecer": 0.42,
+   "y": 760,
+   "blocos": [
+    {
+     "branco": "A ceia dura uma noite. O buraco no caixa *entra em janeiro com você.*",
+     "tam": 58
+    },
+    {
+     "caixa": "Comente *CLIENTES* e eu te mostro por onde começar a encher a agenda de janeiro 🔥"
+    }
+   ]
+  }
+ ]
+}

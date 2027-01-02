@@ -1,0 +1,16 @@
+{
+ "foto": "/home/claude/fotos-kenia/IMG_9331.jpg",
+ "foto_drive": "1NBKPUnlKeOMIT7-kZi7FLeNwnZbNhDAi (IMG_9331.JPG, treino MMA, olhar sério)",
+ "saida": "posts/2026-12-13/kenia-extra",
+ "cortes": {"largo": [0, 100, 1200], "medio": [150, 170, 900], "perto": [230, 200, 740]},
+ "slides": [
+  {"corte": "largo", "y": 880, "blocos": [{"caixa": "Ter mais seguidores vai te deixar *pobre.*", "tam": 64}]},
+  {"corte": "medio", "y": 860, "blocos": [{"caixa": "Você grava trend, faz sorteio e comemora cada seguidor novo."}, {"caixa": "E a agenda continua *vazia.*", "tam": 54}]},
+  {"corte": "perto", "y": 880, "blocos": [{"caixa": "Seguidor não paga boleto.", "tam": 56}, {"caixa": "Quem paga é *cliente.* E você não está falando com ele."}]},
+  {"corte": "medio", "y": 860, "blocos": [{"caixa": "Mil seguidores que não compram custam o seu tempo, a sua energia e o seu mês."}, {"caixa": "Isso é *plateia.* Não é negócio.", "tam": 54}]},
+  {"corte": "perto", "y": 800, "blocos": [{"caixa": "Faça isso hoje:", "tam": 52}, {"caixa": "1. Escreva na bio *o que você resolve* e para quem."}, {"caixa": "2. Termine cada post com um pedido: comente, chame no direct, *marque.*"}]},
+  {"corte": "medio", "y": 840, "blocos": [{"caixa": "3. Responda todo direct em até uma hora, com um *horário concreto.*"}, {"caixa": "4. Fale do *problema do seu cliente,* não da sua rotina."}]},
+  {"corte": "largo", "y": 860, "blocos": [{"caixa": "Dá 2 toques na tela ❤️", "tam": 54}, {"caixa": "se você já comemorou seguidor num mês em que *faltou cliente.*"}]},
+  {"corte": "perto", "escurecer": 0.42, "y": 760, "blocos": [{"branco": "Poucos seguidores que compram valem mais que *mil que só assistem.*", "tam": 56}, {"caixa": "Comente *CLIENTES* e eu te mostro como transformar seguidor em cliente 🔥"}]}
+ ]
+}

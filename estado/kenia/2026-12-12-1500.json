@@ -1,0 +1,125 @@
+{
+ "foto": "/home/claude/fotos-kenia/recruta-suado-olhar-serio.jpg",
+ "foto_drive": "1u1mzpHcU98eESuUd1C-HvCAZqk4jYif9 (aeronautica/IMG_0291.jpeg, 1280x853, recruta suado olhar sério à noite, crédito Robério Castro Fotografia)",
+ "saida": "posts/2026-12-12/kenia-1500",
+ "cortes": {
+  "largo": [
+   360,
+   0,
+   540
+  ],
+  "medio": [
+   420,
+   10,
+   470
+  ],
+  "perto": [
+   450,
+   30,
+   420
+  ]
+ },
+ "slides": [
+  {
+   "corte": "largo",
+   "y": 850,
+   "blocos": [
+    {
+     "caixa": "O cliente tem sempre razão. Por isso o seu negócio *não sai do lugar.*",
+     "tam": 58
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 820,
+   "blocos": [
+    {
+     "caixa": "Você abre a agenda no domingo, faz preço de amigo e encaixa quem chega atrasado."
+    },
+    {
+     "caixa": "Chama isso de atendimento. Eu chamo de *negócio sem dono.*"
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 850,
+   "blocos": [
+    {
+     "caixa": "Quem atende todo pedido não tem empresa.",
+     "tam": 52
+    },
+    {
+     "caixa": "Tem uma *fila de exceções.*",
+     "tam": 54
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 760,
+   "blocos": [
+    {
+     "caixa": "Faça isso esta semana:",
+     "tam": 52
+    },
+    {
+     "caixa": "1. Escreva 3 regras: atraso, falta e pagamento. Mande *antes* da primeira sessão."
+    },
+    {
+     "caixa": "2. Feche a agenda fora do horário. Uma exceção vira *regra* em duas semanas."
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 820,
+   "blocos": [
+    {
+     "caixa": "3. Cobre a falta. Quem não paga a falta *falta de novo.*"
+    },
+    {
+     "caixa": "4. Corte o serviço que só um cliente pede e que não dá *lucro.*"
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 870,
+   "blocos": [
+    {
+     "caixa": "5. Preço de amigo é para amigo. Para cliente, *preço de tabela.*",
+     "tam": 52
+    }
+   ]
+  },
+  {
+   "corte": "largo",
+   "y": 860,
+   "blocos": [
+    {
+     "caixa": "Dá 2 toques na tela ❤️",
+     "tam": 54
+    },
+    {
+     "caixa": "se você já abriu a agenda num domingo para um cliente que *nem apareceu.*"
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "escurecer": 0.42,
+   "y": 740,
+   "blocos": [
+    {
+     "branco": "Cliente respeita quem tem regra. O resto ele *usa.*",
+     "tam": 58
+    },
+    {
+     "caixa": "Envia para o amigo que ainda diz *sim para tudo* 🔥"
+    }
+   ]
+  }
+ ]
+}

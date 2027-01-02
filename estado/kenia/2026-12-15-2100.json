@@ -1,0 +1,127 @@
+{
+ "foto": "/home/claude/fotos-kenia/IMG_9334.jpg",
+ "foto_drive": "1dkqw9meUvwFI6yBLZdUNHFKPfevqfJaD (109APPLE/IMG_9334.JPG, guarda de boxe, rashguard preta, olhar firme)",
+ "saida": "posts/2026-12-15/kenia-2100",
+ "cortes": {
+  "largo": [
+   0,
+   90,
+   1185
+  ],
+  "medio": [
+   120,
+   120,
+   1030
+  ],
+  "perto": [
+   190,
+   150,
+   880
+  ]
+ },
+ "slides": [
+  {
+   "corte": "largo",
+   "y": 850,
+   "blocos": [
+    {
+     "caixa": "Eu vendi água na praia com uma bicicleta enferrujada.",
+     "tam": 54
+    },
+    {
+     "caixa": "Você tem vergonha de *mandar uma mensagem.*",
+     "tam": 56
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 880,
+   "blocos": [
+    {
+     "caixa": "Você tem curso, tem Instagram e tem WhatsApp."
+    },
+    {
+     "caixa": "E fica esperando o cliente *adivinhar* que você está vendendo."
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 900,
+   "blocos": [
+    {
+     "caixa": "Você diz que não quer incomodar."
+    },
+    {
+     "caixa": "O nome disso é *orgulho.* E orgulho não paga aluguel.",
+     "tam": 54
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 860,
+   "blocos": [
+    {
+     "caixa": "Com uns 18 anos, perdi os dois empregos *ao mesmo tempo.*"
+    },
+    {
+     "caixa": "Eu e a minha namorada íamos ao shopping só para usar o Wi-Fi e procurar um jeito de ganhar dinheiro."
+    }
+   ]
+  },
+  {
+   "corte": "largo",
+   "y": 860,
+   "blocos": [
+    {
+     "caixa": "Vendemos chinelo, cosmético e joia. Depois, água na praia."
+    },
+    {
+     "caixa": "Foi a água que *fez caixa.* A bicicleta era enferrujada. O dinheiro era de verdade."
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 860,
+   "blocos": [
+    {
+     "caixa": "Esse dinheiro era para casar. Teve gente que fez chacota: \"não casa, não vale a pena\"."
+    },
+    {
+     "caixa": "Hoje ela é a *minha esposa.*",
+     "tam": 54
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 880,
+   "blocos": [
+    {
+     "caixa": "Agora responda com sinceridade:",
+     "tam": 52
+    },
+    {
+     "caixa": "Quantas pessoas você chamou hoje para comprar? Se foi zero, o problema *não é o mercado.*"
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "escurecer": 0.42,
+   "y": 740,
+   "blocos": [
+    {
+     "branco": "Quem tem vergonha de vender termina *trabalhando para quem não tem.*",
+     "tam": 58
+    },
+    {
+     "caixa": "Comente *CLIENTES* e eu te mostro como chamar o cliente sem parecer desesperado 🔥"
+    }
+   ]
+  }
+ ]
+}

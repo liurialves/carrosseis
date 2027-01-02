@@ -1,0 +1,36 @@
+{
+ "foto": "/home/claude/fotos-kenia/70-miradouro.jpg",
+ "foto_drive": "1ADhAlp0-GwDifSTI1hcXk6DomaIpL2jz (70-lisboa-miradouro-castelo-sorrindo.jpg, 1440x1920, miradouro do Castelo, suéter azul; última vez em 08/12)",
+ "saida": "posts/2026-12-27/kenia-1500",
+ "horario": "12:00",
+ "cortes": {"largo": [0, 100, 1440], "medio": [170, 330, 1100], "perto": [300, 470, 840]},
+ "slides": [
+  {"corte": "largo", "y": 790, "blocos": [
+    {"caixa": "Atender bem não faz o cliente *voltar.*", "tam": 58},
+    {"caixa": "Ele elogia, vai embora e marca com o *concorrente.*", "tam": 50}]},
+  {"corte": "medio", "y": 820, "blocos": [
+    {"caixa": "Ninguém volta por gratidão. Volta porque alguém *chamou.*", "tam": 50},
+    {"caixa": "Abra a sua agenda e faça isso...", "tam": 48}]},
+  {"corte": "perto", "y": 820, "blocos": [
+    {"caixa": "Antes de o cliente ir embora, marque o próximo horário.", "tam": 48},
+    {"caixa": "Não pergunte se ele quer voltar. Pergunte *quando.*", "tam": 50}]},
+  {"corte": "medio", "y": 820, "blocos": [
+    {"caixa": "Quem não marcou recebe uma mensagem em 7 dias.", "tam": 48},
+    {"caixa": "Pergunte como ficou o *resultado.*", "tam": 50}]},
+  {"corte": "largo", "y": 800, "blocos": [
+    {"caixa": "Faça a lista de quem não aparece há 60 dias.", "tam": 48},
+    {"caixa": "Mande uma mensagem com dois horários *livres.*", "tam": 50}]},
+  {"corte": "perto", "y": 800, "blocos": [
+    {"caixa": "Exemplo: \"Tenho quinta às 18h ou sábado às 10h. Guardo para você?\"", "tam": 46},
+    {"caixa": "Horário certo fecha mais que \"quando você *quiser\".*", "tam": 46}]},
+  {"corte": "medio", "y": 800, "blocos": [
+    {"caixa": "Cliente novo custa anúncio, tempo e conversa.", "tam": 48},
+    {"caixa": "Cliente que volta custa uma *mensagem.*", "tam": 52}]},
+  {"corte": "perto", "y": 840, "blocos": [
+    {"caixa": "Antes de abrir o WhatsApp...", "tam": 50},
+    {"caixa": "dá 2 toques na tela ❤️", "tam": 52}]},
+  {"corte": "perto", "escurecer": 0.42, "y": 740, "blocos": [
+    {"branco": "Cliente esquecido é cliente do *concorrente.*", "tam": 60},
+    {"caixa": "Envia para o amigo que atende bem e vive com a agenda vazia 🔥", "tam": 46}]}
+ ]
+}

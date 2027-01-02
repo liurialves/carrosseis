@@ -1,0 +1,125 @@
+{
+ "foto": "/home/claude/fotos-kenia/aeronautica-olhar-serio.jpg",
+ "foto_drive": "1dTvahCXcq7KzxYoEnwoAd6cKZGOboeWl (40-aeronautica-chuva-olhar-serio-WM.jpg, 1280x853, crédito Robério Castro Fotografia)",
+ "saida": "posts/2026-12-11/kenia-2100",
+ "cortes": {
+  "largo": [
+   380,
+   0,
+   682
+  ],
+  "medio": [
+   420,
+   90,
+   600
+  ],
+  "perto": [
+   455,
+   140,
+   520
+  ]
+ },
+ "slides": [
+  {
+   "corte": "largo",
+   "y": 850,
+   "blocos": [
+    {
+     "caixa": "Trabalhar duro é exatamente o que está te *mantendo pobre.*",
+     "tam": 58,
+     "largura": 830
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 830,
+   "blocos": [
+    {
+     "caixa": "Você acorda às 6, atende até as 23 e ainda se orgulha de dizer que não para.",
+     "largura": 910
+    },
+    {
+     "caixa": "Parabéns. Você virou a *peça mais barata* da sua própria empresa.",
+     "largura": 770
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 840,
+   "blocos": [
+    {
+     "caixa": "Esforço não paga boleto.",
+     "tam": 54,
+     "largura": 620
+    },
+    {
+     "caixa": "Quem vende hora tem teto. E você bate nesse teto *todo santo mês.*",
+     "largura": 810
+    }
+   ]
+  },
+  {
+   "corte": "medio",
+   "y": 830,
+   "blocos": [
+    {
+     "caixa": "Eu sei porque eu fui esse cara.",
+     "tam": 52,
+     "largura": 730
+    },
+    {
+     "caixa": "12 horas no restaurante, extra à noite num clube, dois anos de Uber. Cansado, farto e *no mesmo lugar.*",
+     "largura": 840
+    }
+   ]
+  },
+  {
+   "corte": "largo",
+   "y": 830,
+   "blocos": [
+    {
+     "caixa": "O que mudou não foi trabalhar mais. Foi parar de *vender hora* e montar um sistema que traz cliente.",
+     "largura": 840
+    },
+    {
+     "caixa": "1.500 € para 7.000 € por mês. As mesmas 24 horas.",
+     "largura": 600
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "y": 860,
+   "blocos": [
+    {
+     "caixa": "Agora responde com sinceridade:",
+     "tam": 52,
+     "largura": 810
+    },
+    {
+     "caixa": "Se você sumir 30 dias, o seu negócio *sobrevive?*",
+     "tam": 54,
+     "largura": 610
+    }
+   ]
+  },
+  {
+   "corte": "perto",
+   "escurecer": 0.4,
+   "y": 760,
+   "blocos": [
+    {
+     "branco": "Se a resposta é não, você não tem uma empresa. Tem um *emprego sem salário.*",
+     "tam": 56,
+     "largura": 720
+    },
+    {
+     "caixa": "Comente *CLIENTES* e eu te mostro como sair dessa armadilha 🔥",
+     "largura": 820
+    }
+   ]
+  }
+ ]
+}
